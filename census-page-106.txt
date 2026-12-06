@@ -1,0 +1,58 @@
+                                                                                                 POLIREV Reviewer | Post-Midterm
+
+
+  • The guidelines bind prosecutors only. They are NOT CONCLUSIVE on the courts, which keep the
+    SOLE PREROGATIVE to approve or reject a plea bargain. That sets up People v. Montierro below:
+    the court must act on all the factors before it, not on the prosecution's internal rule alone.
+
+
+
+                    CASE: PEOPLE V. MONTIERRO, G.R. 254564, 26 JULY 2022
+
+ He could not recall the title in class and later sent it by message.
+
+  Facts. In a plea bargaining, the prosecutor invoked a DOJ guideline to justify refusing the plea. The
+  judge, solely on the basis of that guideline, stopped the plea bargaining.
+
+  HELD. INVALID. The judge must make an INDEPENDENT ASSESSMENT whether to allow the plea
+  bargain, regardless of any internal rule of the prosecution. By acting purely on the DOJ rule, the judge
+  bound himself to a rule that covers only prosecutors. The case was remanded to the trial court.
+
+  Its importance. The Court laid down requisites for valid rulings on plea bargains, since reiterated.
+
+ THE DOUBLE JEOPARDY ASPECT. Since the plea bargain had led to a dismissal, would a remand put the
+  accused twice in jeopardy? NO.
+
+
+
+
+  MEMORIZE. THE REQUISITES OF DOUBLE JEOPARDY.
+
+   1. A COMPETENT COURT.
+   2. A VALID COMPLAINT or information.
+   3. A VALID PLEA, that is, a valid arraignment.
+   4. CONVICTION, ACQUITTAL, or DISMISSAL without the express consent of the accused.
+
+  In Montierro, the THIRD requisite was missing. There was never a valid plea, precisely because
+  the plea bargaining was invalidated.
+
+
+
+May Congress prescribe the evidence for a crime?
+
+  MEMORIZE. YES. Congress may prescribe the REQUISITE EVIDENCE. But the APPRECIATION of
+  evidence is STRICTLY JUDICIAL.
+
+  • Plenary legislative power includes defining crimes and prescribing penalties, and also
+     prescribing the standard of evidence for conviction.
+  • Treason: the TWO-WITNESS RULE is a standard of evidence prescribed by law.
+  • The chain of custody rule under the Dangerous Drugs Act is an evidentiary requirement to
+    preserve the integrity of the evidence.
+  • People v. Teng Moner, G.R. 202206, 5 March 2018 (Leonardo-De Castro, J.): the appreciation of
+    evidence is strictly judicial.
+
+
+
+
+
+                                                106

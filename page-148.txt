@@ -1,0 +1,55 @@
+                                                                                               POLIREV Reviewer | Post-Midterm
+
+
+• An administrative body cannot claim or allocate quasi-judicial authority to itself. It must be
+  conferred by law. Recurring examples: the HLURB, whose statutory grant the Court keeps having to
+   define, and the NCIP: if both parties come from the SAME indigenous community, the NCIP; if
+  from DIFFERENT communities, the RTC.
+• The Administrative Code gives quasi-judicial agencies general authority to summon witnesses,
+   issue subpoenas, issue ancillary writs such as injunctions, issue writs of execution, and usually to
+  punish for contempt. But these corollary powers must likewise be EXPRESSLY conferred.
+• Due process is relaxed. Trial-type hearings are not required; position papers are allowed.
+
+
+
+
+ALSO DISCUSSED. Due process in adjudication; preliminary investigation is not quasi-judicial
+
+• NOTICE is INDISPENSABLE. The HEARING may be summary: labor cases, for one, may be decided on
+  position papers or memoranda.
+• Does Art. VIII, Sec. 14 (no decision without stating clearly and distinctly the facts and the law)
+  apply to quasi-judicial bodies? NO. It governs only the courts.
+• But adjudicating bodies must still state the facts and the law on which their decisions rest. The
+  basis is ANG TIBAY v. COURT OF INDUSTRIAL RELATIONS (1940): the parties must be told the
+  reasons for the decision.
+• Preliminary investigation (PI).
+   – Is there a right to a PI? ONLY IF THE LAW PROVIDES IT. It is statutory, not constitutional.
+   – If the law grants it, does its violation infringe a constitutional right? YES: criminal due
+     process, Art. III, Sec. 14(1).
+   – Do the Ang Tibay rights apply to a PI? NO. A PI is NOT a quasi-judicial proceeding (Santos v.
+     Go, G.R. No. 156081, 19 October 2005).
+   – Why not. Quasi-judicial power is the authority to ascertain the facts and apply the law to the
+      facts so found, ending in a CONCLUSIVE PRONOUNCEMENT on the rights of the parties: "you
+     are right, he is wrong; Mr. Wrong, pay him damages." A PI only determines PROBABLE CAUSE, a
+     prima facie finding for filing the information. Guilt or innocence is decided by the court. A PI is
+     merely an administrative proceeding.
+   – So a PI finding is questioned by RULE 65 certiorari, NOT by Rule 43, which covers only quasi-
+      judicial bodies.
+• CONST. art. III, sec. 16. All persons shall have the right to a speedy disposition of their cases before all
+   judicial, quasi-judicial, or administrative bodies.
+   – The Constitution itself distinguishes quasi-judicial from administrative proceedings. The
+     reference to administrative bodies covers the PI.
+• ESTRADA v. OMBUDSMAN, G.R. Nos. 212140-41, 21 January 2015 (not yet asked in the Bar).
+  Senator Jinggoy Estrada, a respondent in the Ombudsman's PI over the pork barrel scam, complained
+  that he was not furnished the counter-affidavits of his co-respondents, and invoked the Ang Tibay
+   rights.
+   – HELD. The Ang Tibay rights apply only to administrative ADJUDICATION, not to a criminal
+     preliminary investigation.
+   – NOTE. Estrada lost: the Court dismissed his petition. The rights he invoked are those of Ang
+      Tibay.
+
+
+
+
+
+                                              148

@@ -1,0 +1,61 @@
+                                                                                               POLIREV Reviewer | Post-Midterm
+
+
+THE FINAL EXAM TRAP. Asked "what is a legislative veto?", many students still answer that it is the
+President rejecting a bill. It is not.
+
+
+
+     CASES: MACALINTAL V. COMELEC (2003), FOLLOWED IN ABAKADA GURO PARTY LIST V.
+                                PURISIMA (2008)
+
+Facts.
+
+• Abakada involved the attrition law affecting the Bureau of Internal Revenue and the Bureau of
+  Customs. The Secretary of Finance was to make the implementing rules.
+• Macalintal involved the Overseas Absentee Voting Law. The COMELEC was to make the
+  implementing rules.
+• Both laws created a JOINT CONGRESSIONAL OVERSIGHT COMMITTEE, of members from the Senate
+  and the House, empowered to APPROVE the implementing rules. In practice, the committee would
+  review the rules and order changes: delete this section, replace that one, reduce this.
+
+HELD. UNCONSTITUTIONAL, for THREE REASONS adopted uniformly in both cases. (NOTE:
+Macalintal came first and rested chiefly on the COMELEC's constitutional independence; the presentment
+reasoning is Abakada's.)
+
+1. SEPARATION OF POWERS. Making implementing rules is ENFORCEMENT of the law. Once a law
+   takes effect, Congress has no business participating in its enforcement.
+2. THE RULE ON PRESENTMENT. In reviewing the rules, the committee changed not only the rules but
+    effectively the law itself. Amending a law is legislation, and an amendatory measure must be
+   PRESENTED TO THE PRESIDENT. Here, a mere committee made the amendments, with no bill
+   and no presentment, depriving the President of his check.
+3. PREEMPTION OF JUDICIAL POWER. Once implementing rules are promulgated, ONLY THE
+   SUPREME COURT, upon challenge, may nullify them. The committee could nullify provisions on
+    its own, which preempts the Court. That too violates separation of powers, this time as a
+    legislative intrusion into judicial authority.
+
+
+
+
+ALSO DISCUSSED. Not every joint oversight committee is a legislative veto
+
+• BAR CAUTION. Do not conclude that a law is void merely because it creates a joint legislative
+  oversight committee. Some are valid. What decides it is the power given. A committee that only
+  monitors and coordinates is doing scrutiny. One empowered to approve implementing rules is a
+   legislative veto.
+
+Carpio v. Executive Secretary, G.R. No. 96409, 14 February 1992.
+
+• Facts. The PNP Law, R.A. 6975, created a Special Oversight Committee of legislators, the chairs of
+  the relevant committees of both Houses, to plan and oversee the transfer, merger or absorption of
+  agencies into the DILG, in the phases the statute fixed. It was challenged as an encroachment on the
+   President's power of control (he also put it as a challenge to a legislative veto).
+• HELD. VALID. The committee was ad hoc and transitory, ceasing once the transfer was done, and no
+  executive department, bureau or office was placed under its control. Enforcement stayed with the
+   Executive.
+
+
+
+
+
+                                               73

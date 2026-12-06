@@ -1,0 +1,1898 @@
+[
+  [
+    {
+      "q": "A coastal State’s EEZ generally extends how far from the baselines?",
+      "o": [
+        "12 nautical miles",
+        "24 nautical miles",
+        "200 nautical miles",
+        "350 nautical miles"
+      ],
+      "a": 2,
+      "e": "The EEZ extends up to 200 nautical miles. Its resource rights differ from territorial sovereignty.",
+      "p": 20
+    },
+    {
+      "q": "What did the VFA waiver cover in Arigo v. Swift?",
+      "o": [
+        "All civil suits",
+        "Criminal jurisdiction",
+        "Every environmental claim",
+        "Commercial contracts only"
+      ],
+      "a": 1,
+      "e": "The waiver was limited to criminal jurisdiction; the writ petition was not covered.",
+      "p": 4
+    },
+    {
+      "q": "A US naval vessel runs aground in Philippine waters. A litigant argues that the VFA’s waiver of criminal jurisdiction automatically permits a writ of kalikasan against US officials in their official capacities. Under Arigo, what is the best answer?",
+      "o": [
+        "Yes, because any waiver is a waiver of all immunity",
+        "No, the waiver was limited to criminal jurisdiction",
+        "Yes, because all environmental petitions override immunity",
+        "No, because the Court ruled no Philippine waters were affected"
+      ],
+      "a": 1,
+      "e": "Arigo construed the VFA waiver strictly: it concerned criminal jurisdiction, not the special civil action. The petition was denied.",
+      "p": 4
+    },
+    {
+      "q": "The United States did not ratify UNCLOS. A student says the Arigo majority itself labeled all UNCLOS concepts jus cogens. What is the best source-based correction?",
+      "o": [
+        "Correct, the majority used that label for all UNCLOS rules",
+        "The reviewer says the Court did not call UNCLOS jus cogens; it expected flag-state responsibility under Article 31",
+        "The Court held all flag states immune from international responsibility",
+        "The Court held the Philippines had no maritime rights"
+      ],
+      "a": 1,
+      "e": "The reviewer distinguishes the majority from the lecturer’s jus cogens characterization and Justice Carpio’s separate-opinion framing.",
+      "p": 5
+    },
+    {
+      "q": "A law changes archipelagic baselines. A petitioner claims that every feature left outside those baselines is automatically lost as national territory. Which answer best reflects Magallona?",
+      "o": [
+        "A baseline by itself transfers the feature to another State",
+        "Baselines measure maritime zones and do not themselves govern acquisition or loss of territory",
+        "Only features inside a 12-mile territorial sea can be islands",
+        "The Court must decide whether Congress chose the wisest baseline policy"
+      ],
+      "a": 1,
+      "e": "The Court rejected the loss-of-territory argument; the reviewer separately describes the regime of islands for Kalayaan and Scarborough.",
+      "p": 8
+    },
+    {
+      "q": "A city imposes a curfew on minors but provides meaningful exceptions for religious, school and civic activities. Which distinction from SPARK is most relevant?",
+      "o": [
+        "The Court upheld every challenged curfew ordinance",
+        "Quezon City’s ordinance was upheld, while the Manila and Navotas ordinances were struck down",
+        "Every curfew is automatically unconstitutional",
+        "The Court held minors have no constitutional rights"
+      ],
+      "a": 1,
+      "e": "The reviewer highlights the availability of exceptions in the Quezon City ordinance and rejects the lecture’s implication that all the ordinances survived.",
+      "p": 11
+    },
+    {
+      "q": "During an occupation, an individual assists the enemy and later claims that all allegiance to the legitimate government was suspended. Which case most directly addresses the issue?",
+      "o": [
+        "Laurel v. Misa",
+        "Cabanas v. Pilapil",
+        "Tolentino v. Secretary of Finance",
+        "Sarmiento v. Mison"
+      ],
+      "a": 0,
+      "e": "Laurel v. Misa held that allegiance remained despite occupation and the treason law was not suspended.",
+      "p": 14
+    },
+    {
+      "q": "A civil proceeding conducted by an occupation-era court was not political in complexion. After liberation a party argues that all judicial proceedings from the occupation automatically vanished. Which case addresses this?",
+      "o": [
+        "Co Kim Cham v. Valdez Tan Keh",
+        "Laurel v. Misa",
+        "Arigo v. Swift",
+        "SPARK v. Quezon City"
+      ],
+      "a": 0,
+      "e": "Co Kim Cham recognized the continuing validity of non-political judicial acts and proceedings of occupation governments.",
+      "p": 15
+    },
+    {
+      "q": "A foreign State rents a building for its embassy; a separate hypothetical transaction subleases retail space for private commercial businesses. What distinction should a court examine first?",
+      "o": [
+        "The color of the State’s flag",
+        "The governmental or commercial nature of each act",
+        "Whether the landlord is a voter",
+        "Whether every State contract automatically waives all immunity"
+      ],
+      "a": 1,
+      "e": "The reviewer illustrates jure imperii with an embassy lease and jure gestionis with commercial subleases; the nature of the particular transaction matters.",
+      "p": 17
+    },
+    {
+      "q": "A Philippine landowner’s property is taken by the Philippine State without expropriation proceedings or payment. The State invokes immunity against a claim for just compensation. What qualification does the reviewer identify?",
+      "o": [
+        "The claim is automatically barred because all takings are immune",
+        "The reviewer discusses an exception permitting a just-compensation claim against our own State",
+        "The exception always applies to all foreign States",
+        "A landowner can never claim compensation"
+      ],
+      "a": 1,
+      "e": "The reviewer’s note specifically frames the exception as a claim against our own State, citing Ministerio and Amigable.",
+      "p": 17
+    },
+    {
+      "q": "A foreign government-owned company claims immunity, supported by endorsements from counsel and a foreign embassy, but its project appears commercial. What is the reviewer’s best analytical approach?",
+      "o": [
+        "Endorsements alone end the judicial inquiry",
+        "Examine evidence and the nature of the acts; distinguish an appropriate DFA determination from other endorsements",
+        "Every foreign-owned corporation is absolutely immune",
+        "Any foreign ambassador’s letter is a Philippine court judgment"
+      ],
+      "a": 1,
+      "e": "GTZ and China National Machinery examine evidence, the character of the activity, and the role of the DFA. The reviewer flags nuance and tension in the certification cases.",
+      "p": 18
+    }
+  ],
+  [
+    {
+      "q": "Which statement correctly distinguishes suability and liability?",
+      "o": [
+        "Consent automatically admits liability",
+        "Consent allows the suit; liability still must be proved",
+        "A suable agency is always liable",
+        "A liable State needs no claims process"
+      ],
+      "a": 1,
+      "e": "Consent opens the courthouse door, but does not establish the merits or automatically permit execution.",
+      "p": 31
+    },
+    {
+      "q": "Which body may amend a bill that must originate in the House?",
+      "o": [
+        "The Senate",
+        "The Supreme Court",
+        "The Commission on Audit",
+        "The JBC"
+      ],
+      "a": 0,
+      "e": "House origination does not prevent the Senate from proposing amendments.",
+      "p": 35
+    },
+    {
+      "q": "A government agency has a charter expressly giving it power to sue and be sued. A claimant argues that this alone proves the agency must pay damages. What is the best response?",
+      "o": [
+        "Correct: consent is an admission of liability",
+        "Incorrect: consent to suit and liability are distinct",
+        "Correct: all public funds are automatically executable",
+        "Incorrect: a charter can never give consent"
+      ],
+      "a": 1,
+      "e": "An express sue-and-be-sued clause may establish suability; the claimant must still establish liability, and payment is subject to governing rules.",
+      "p": 30
+    },
+    {
+      "q": "A military trainee sues the Chief of Staff for damages. No money is appropriated for the award, so Congress would need to appropriate funds. Which comparison from the reviewer is most applicable?",
+      "o": [
+        "Garcia: the action is in substance against the State",
+        "Ruiz v. Cabahug: a claim always proceeds without consent",
+        "Merritt: any defendant named in a complaint is automatically liable",
+        "Angara: election-protest rules control"
+      ],
+      "a": 0,
+      "e": "The reviewer treats Garcia as a suit against the State because satisfying judgment requires a further affirmative State act: an appropriation.",
+      "p": 24
+    },
+    {
+      "q": "An incorporated government agency’s charter expressly authorizes it to sue and be sued. The claimant says this means the damages claim automatically succeeds. What is the best answer?",
+      "o": [
+        "The charter establishes liability regardless of proof",
+        "The charter may establish consent to suit, but liability remains a separate issue",
+        "The charter applies only if the President approves the lawsuit",
+        "An incorporated agency is never suable"
+      ],
+      "a": 1,
+      "e": "A sue-and-be-sued clause can establish suability; the merits and the rules for payment are separate questions.",
+      "p": 26
+    },
+    {
+      "q": "A primarily governmental unincorporated agency is sued on its proprietary cargo-handling contract. Which answer reflects the reviewer’s Mobil Philippines discussion?",
+      "o": [
+        "The proprietary service automatically makes every government agency suable",
+        "Under the reviewer’s agency-function analysis, prior consent remains necessary",
+        "The contract automatically proves negligence",
+        "Only the Senate can decide the dispute"
+      ],
+      "a": 1,
+      "e": "The reviewer emphasizes the Bureau of Customs’ primary governmental function even though arrastre services were proprietary.",
+      "p": 27
+    },
+    {
+      "q": "A government lawyer announces in open court that they personally waive the State’s immunity. Does that statement alone establish valid consent?",
+      "o": [
+        "Yes, all government lawyers have unlimited waiver power",
+        "No, the reviewer says a unilateral manifestation by counsel is insufficient",
+        "Yes, but only if the claimant agrees",
+        "Yes, whenever the amount is liquidated"
+      ],
+      "a": 1,
+      "e": "The reviewer cites Republic v. Purisima for the point that government counsel cannot waive immunity merely by a manifestation or stipulation.",
+      "p": 29
+    },
+    {
+      "q": "The United States contracts to repair wharves at a naval base. A contractor asserts that every state contract is automatically a waiver of immunity. What is the most relevant answer?",
+      "o": [
+        "Correct, all contracts are jure gestionis",
+        "Determine the contract’s nature and purpose; the naval repairs were treated as jure imperii",
+        "Contracts are irrelevant to immunity in every case",
+        "The claim must go directly to the JBC"
+      ],
+      "a": 1,
+      "e": "United States v. Ruiz treated the naval-base work as sovereign in purpose; signing the contract did not itself imply consent.",
+      "p": 29
+    },
+    {
+      "q": "A claimant obtains statutory permission to sue the State after an ambulance accident. The driver was an ordinary government employee. Which distinction should the court address?",
+      "o": [
+        "Permission to sue automatically proves liability",
+        "Suability and liability are distinct; Merritt examined whether the State acted through a special agent",
+        "Consent eliminates the need for evidence",
+        "The driver automatically becomes a constitutional commissioner"
+      ],
+      "a": 1,
+      "e": "Merritt allowed the suit but found no liability on the special-agent theory discussed in the reviewer.",
+      "p": 31
+    },
+    {
+      "q": "All 24 senators vote on concurrence in a treaty: 15 vote yes and nine vote no. What is the result under the reviewer’s example?",
+      "o": [
+        "Concurrence, because 15 is a simple majority",
+        "No concurrence: two-thirds of all senators is 16",
+        "Concurrence, because nine is a minority",
+        "Concurrence if the House approves the treaty"
+      ],
+      "a": 1,
+      "e": "The reviewer contrasts a simple majority with the constitutional two-thirds requirement for treaty concurrence.",
+      "p": 33
+    },
+    {
+      "q": "An electoral commission has express power to decide contests but no detailed express procedural rule. May it establish necessary procedural rules, under Angara?",
+      "o": [
+        "No, any procedural rule requires a separate statute",
+        "Yes, a reasonably necessary procedural power may be implied from the express adjudicative grant",
+        "Yes, because it may repeal the Constitution",
+        "No, because deadlines are never permitted"
+      ],
+      "a": 1,
+      "e": "Angara illustrates necessary implication, while the reviewer corrects the lecturer’s account of the Commission’s creation and the protest.",
+      "p": 39
+    },
+    {
+      "q": "The President appoints a lower-court judge and later attempts to remove the judge solely by invoking an implied power accompanying appointment. What controls?",
+      "o": [
+        "The general implication always overrides the Constitution",
+        "Specific constitutional provisions on judicial discipline and removal control",
+        "Any appointing authority may remove a judge at will",
+        "The House may remove the judge by simple resolution"
+      ],
+      "a": 1,
+      "e": "The power to appoint does not override the constitutional provisions assigning discipline and removal of lower-court judges to the Supreme Court.",
+      "p": 39
+    }
+  ],
+  [
+    {
+      "q": "Which change generally requires an LGU plebiscite?",
+      "o": [
+        "Ordinary legislative districting",
+        "Creation of an LGU",
+        "Appointment of a Cabinet secretary",
+        "A committee hearing"
+      ],
+      "a": 1,
+      "e": "Creation, division, merger, abolition and substantial boundary alteration are covered by Article X, Section 10.",
+      "p": 51
+    },
+    {
+      "q": "What is the purpose of an inquiry under Article VI, Section 21?",
+      "o": [
+        "To issue criminal convictions",
+        "To obtain information in aid of legislation",
+        "To appoint judges",
+        "To try impeachment cases"
+      ],
+      "a": 1,
+      "e": "Legislative inquiry must be in aid of legislation and respect procedural and individual rights.",
+      "p": 56
+    },
+    {
+      "q": "A law divides an existing province into legislative districts without creating or altering an LGU. A voter demands an Article X, Section 10 plebiscite solely because of the districting. What is the reviewer’s answer?",
+      "o": [
+        "A plebiscite is automatically required for every districting law",
+        "No plebiscite is required for legislative districting itself",
+        "Only senators vote in the plebiscite",
+        "The President can waive a mandatory plebiscite"
+      ],
+      "a": 1,
+      "e": "The reviewer distinguishes legislative reapportionment from creation or substantial alteration of an LGU.",
+      "p": 53
+    },
+    {
+      "q": "The President-elect has not yet been chosen when the new term begins. Under the situation described in Article VII, Section 7, who acts as President?",
+      "o": [
+        "The Vice-President-elect",
+        "The outgoing Speaker automatically becomes President",
+        "The Chief Justice automatically becomes President",
+        "The Senate must appoint a new President"
+      ],
+      "a": 0,
+      "e": "The Vice-President-elect acts when the President-elect has not been chosen or fails to qualify; the reviewer distinguishes succession on death or permanent disability.",
+      "p": 43
+    },
+    {
+      "q": "A person is only a respondent in preliminary investigation. The Justice Secretary personally issues a watch-list order under the challenged circular to stop travel. Which case and issue are most relevant?",
+      "o": [
+        "Genuino: validity of the DOJ circular and the restraint on travel",
+        "Balag: end of legislative contempt",
+        "Sema: creation of legislative districts",
+        "Umali: directly affected provincial voters"
+      ],
+      "a": 0,
+      "e": "Genuino invalidated the challenged watch-list framework. A PHDO under the subsequent court rule requires judicial issuance and its own conditions.",
+      "p": 46
+    },
+    {
+      "q": "A Coast Guard officer is promoted after the service’s transfer to a civilian department. The confirmation requirement for armed-forces officers of a specified rank is invoked. Which result reflects Soriano III v. Lista as summarized?",
+      "o": [
+        "Confirmation was no longer required in the circumstances",
+        "Every civilian promotion needs confirmation",
+        "The promotion is void solely because it occurred in a civilian department",
+        "The Court ordered a provincial plebiscite"
+      ],
+      "a": 0,
+      "e": "The reviewer describes the Coast Guard as transferred out of the Armed Forces for the relevant appointment-confirmation analysis.",
+      "p": 48
+    },
+    {
+      "q": "Congress passes an election-synchronization law for an autonomous region without changing its political structure. Must it be submitted to a plebiscite solely because the organic law was amended?",
+      "o": [
+        "Always, every statutory amendment requires a plebiscite",
+        "No, Kida distinguished synchronization from an amendment altering political organization or structure",
+        "Yes, because every election date must be approved by voters twice",
+        "No, because the Constitution prohibits all regional plebiscites"
+      ],
+      "a": 1,
+      "e": "The reviewer says the synchronization law did not change the political organization or structure that triggered the plebiscite requirement in its Kida analysis.",
+      "p": 55
+    },
+    {
+      "q": "Congress creates an additional legislative district within an existing province without creating or dividing the province. A voter insists a plebiscite is required for the district alone. What is the reviewer’s answer?",
+      "o": [
+        "No, districting alone is distinct from the specified LGU changes",
+        "Yes, every redistricting automatically requires a plebiscite",
+        "Yes, but only the Senate votes",
+        "No, because a province can never have multiple districts"
+      ],
+      "a": 0,
+      "e": "The reviewer cites Bagabuyo for the no-plebiscite distinction. Aquino III principally addressed the 250,000 population requirement.",
+      "p": 53
+    },
+    {
+      "q": "A component city is proposed for conversion to highly urbanized status. Under the reviewer’s Umali discussion, which electorate was considered directly affected?",
+      "o": [
+        "Only the city’s incumbent officials",
+        "The entire province, due to political and economic consequences",
+        "Only residents of an unrelated highly urbanized city",
+        "Only the House of Representatives"
+      ],
+      "a": 1,
+      "e": "Umali considered the entire province affected by the change in political relationship and fiscal allocation.",
+      "p": 53
+    },
+    {
+      "q": "A legislative inquiry ends and the committee submits its report, but a detained resource person remains in custody for contempt. What is the relevant limit under Balag as summarized?",
+      "o": [
+        "Detention may continue indefinitely",
+        "The authority to punish for contempt ends with conclusion of the inquiry or adjournment of Congress",
+        "The contempt order automatically becomes a criminal sentence",
+        "The person must wait for a presidential pardon"
+      ],
+      "a": 1,
+      "e": "The reviewer contrasts Balag with the old Arnault approach: contempt ends at the inquiry’s conclusion or, alternatively, congressional adjournment.",
+      "p": 57
+    },
+    {
+      "q": "A Senate resolution orders an inquiry into a private transaction but contains no reference to pending or potential legislation. Which issue from Bengzon is most directly raised?",
+      "o": [
+        "Whether the inquiry is genuinely in aid of legislation",
+        "Whether the person holds a Coast Guard rank",
+        "Whether the LGU has 250,000 residents",
+        "Whether the President nominated a Vice-President"
+      ],
+      "a": 0,
+      "e": "The reviewer reports that the Court nullified the inquiry because the resolution did not reveal a legislative purpose.",
+      "p": 59
+    },
+    {
+      "q": "The lecturer cites a later Coast Guard case as holding that Coast Guard personnel remained in the Armed Forces under the Articles of War. What should a careful student do?",
+      "o": [
+        "Repeat the claim as an uncontested holding",
+        "Note that the reviewer flags a mismatch: the likely Caballero decision was a discipline case and did not support that claimed holding",
+        "Treat Soriano as a provincial districting case",
+        "Ignore the reviewer’s corrective note"
+      ],
+      "a": 1,
+      "e": "The reviewer expressly cautions that the probable Caballero decision differs from the class account and does not establish the claimed Articles-of-War holding.",
+      "p": 49
+    }
+  ],
+  [
+    {
+      "q": "A witness receives a legislative summons. What is the general rule on self-incrimination?",
+      "o": [
+        "Ignore the summons",
+        "Appear and invoke it against an incriminating question",
+        "The privilege never applies",
+        "Refuse every question in advance"
+      ],
+      "a": 1,
+      "e": "A witness generally must appear and claim the privilege in response to a specific incriminating question.",
+      "p": 83
+    },
+    {
+      "q": "Which type of legislative oversight is described as consensual?",
+      "o": [
+        "Scrutiny",
+        "Contempt",
+        "Legislative veto",
+        "Inquiry under Section 21"
+      ],
+      "a": 0,
+      "e": "The reviewer distinguishes consensual scrutiny from coercive inquiry and unconstitutional legislative supervision.",
+      "p": 83
+    },
+    {
+      "q": "A summoned witness tells a legislative committee they will not attend because some future question might incriminate them. What is the general rule?",
+      "o": [
+        "The witness may disregard the summons entirely",
+        "The witness generally must attend and invoke the privilege against a specific incriminating question",
+        "The witness can never invoke the privilege",
+        "The committee must promise immunity before issuing a summons"
+      ],
+      "a": 1,
+      "e": "An ordinary witness generally claims the privilege when an incriminating question is asked, rather than refusing to appear altogether.",
+      "p": 66
+    },
+    {
+      "q": "A chamber relies on a continuing-effect clause only in its general rules, while its inquiry rules lack one and were not republished for the new Congress. What distinction does the reviewer draw from Ong?",
+      "o": [
+        "A general-rules clause necessarily cures every inquiry-rule publication issue",
+        "A clause in the inquiry rules themselves is the relevant nuance; a clause only in general rules does not satisfy the specific requirement",
+        "No inquiry rules are ever subject to publication",
+        "An inquiry may always proceed without rules"
+      ],
+      "a": 1,
+      "e": "The reviewer distinguishes a continuing-effect clause in the inquiry rules themselves from one located only in the general rules.",
+      "p": 64
+    },
+    {
+      "q": "A legislative witness is suspected of giving evasive testimony. The committee orders arrest for contempt without letting the witness explain. What due-process issue from Ong is most direct?",
+      "o": [
+        "No explanation is ever required",
+        "The witness should have an opportunity to explain before contempt for suspected evasive or false testimony",
+        "The witness automatically wins every other dispute",
+        "Only the President can hear the explanation"
+      ],
+      "a": 1,
+      "e": "Ong is discussed for the requirement to give the resource person a chance to explain before the contempt citation.",
+      "p": 64
+    },
+    {
+      "q": "A president issues a blanket order that a broad class of executive officials may not attend legislative inquiries without prior consent, effectively presuming privilege. Which case is most relevant?",
+      "o": [
+        "Senate v. Ermita",
+        "Puyat v. De Guzman",
+        "People v. Veridiano",
+        "Madreo v. Bayron"
+      ],
+      "a": 0,
+      "e": "The reviewer says Senate v. Ermita invalidated the portions of E.O. 464 creating an implied privilege, while distinguishing the question-hour provisions.",
+      "p": 68
+    },
+    {
+      "q": "An agency refuses access to a document by merely saying “Cabinet privilege” but offers no showing linking it to a closed-door meeting. Which concern does the reviewer highlight in Sereno?",
+      "o": [
+        "A label alone always establishes privilege",
+        "The claimant must discharge the burden of showing the information relates to the privileged meeting",
+        "All Cabinet records are automatically public in all circumstances",
+        "Congress may criminally convict the agency"
+      ],
+      "a": 1,
+      "e": "The reviewer notes that Sereno required the agency to establish the connection; it also corrects the lecture’s description of the case as a Senate inquiry.",
+      "p": 70
+    },
+    {
+      "q": "A statute creates a joint legislative committee solely to monitor an executive program; it cannot approve or veto implementing rules. What is the best starting point?",
+      "o": [
+        "Every joint committee is automatically an unconstitutional legislative veto",
+        "Examine its powers: monitoring is distinct from post-enactment approval of implementing rules",
+        "The committee may rewrite the statute without presentment",
+        "The committee automatically controls the courts"
+      ],
+      "a": 1,
+      "e": "The reviewer contrasts permissible monitoring or coordination with the approval power at issue in the legislative-veto cases.",
+      "p": 73
+    },
+    {
+      "q": "An assemblyman withdraws as counsel after an objection, acquires a nominal share, then intervenes in the same controversy to accomplish the same representation. Which principle does Puyat illustrate?",
+      "o": [
+        "A constitutional prohibition can be circumvented by indirect action",
+        "What cannot be done directly cannot be done indirectly",
+        "Every shareholder is barred from litigation",
+        "Only the President may hold corporate shares"
+      ],
+      "a": 1,
+      "e": "The reviewer describes Puyat as barring an indirect attempt to evade the prohibition on personal appearance as counsel.",
+      "p": 76
+    },
+    {
+      "q": "A court has statutory appellate jurisdiction over an Ombudsman administrative case. Congress attempts to prevent the court from issuing an ancillary injunctive writ in exercising that jurisdiction. Which distinction in Carpio-Morales is most relevant?",
+      "o": [
+        "Conferring jurisdiction versus regulating its exercise and procedure",
+        "Treaty concurrence versus plurality voting",
+        "An EEZ versus the territorial sea",
+        "A city’s population versus its land area"
+      ],
+      "a": 0,
+      "e": "Carpio-Morales distinguishes Congress’s power to confer jurisdiction from procedural control over its exercise; the first paragraph of Section 14 was declared ineffective until adopted as a rule.",
+      "p": 80
+    },
+    {
+      "q": "An official was reelected before 12 April 2016 after an earlier-term administrative act, but the complaint was filed after that date. Which source correction is most relevant?",
+      "o": [
+        "The filing date necessarily defeats condonation in every case",
+        "The reviewer says Gonzaga and Madreo focus on the pre-cutoff reelection, unlike the lecturer’s stricter reading of Malapitan",
+        "Criminal liability is always condoned by reelection",
+        "Carpio-Morales never abandoned condonation"
+      ],
+      "a": 1,
+      "e": "The reviewer states that the later rule focuses on reelection before finality, regardless of the complaint’s filing date; the doctrine was abandoned prospectively.",
+      "p": 81
+    },
+    {
+      "q": "A lecturer says Gonzales v. Macaraig allows the President to veto part of any bill whenever it has a separability clause. What correction does the reviewer make?",
+      "o": [
+        "That is a universal partial-veto rule",
+        "Gonzales dealt with inappropriate provisions treated as items in an appropriations act, not a general veto of part of any severable bill",
+        "The President has no veto power over any bill",
+        "A separability clause automatically replaces presentment"
+      ],
+      "a": 1,
+      "e": "The document expressly warns against treating Gonzales as authority for a partial veto of any severable bill.",
+      "p": 75
+    }
+  ],
+  [
+    {
+      "q": "Which is an implied limitation on appropriations?",
+      "o": [
+        "A public purpose",
+        "A guaranteed budget surplus",
+        "A presidential referendum",
+        "A fixed amount in all cases"
+      ],
+      "a": 0,
+      "e": "Public purpose and a determinate or determinable amount are the two implied limitations identified.",
+      "p": 108
+    },
+    {
+      "q": "What may savings augment?",
+      "o": [
+        "Any entirely new project",
+        "An existing deficient item, subject to constitutional conditions",
+        "A different branch’s budget without limits",
+        "An item selected after the fiscal year without law"
+      ],
+      "a": 1,
+      "e": "The reviewer emphasizes actual savings, an existing deficient item, and transfers within the proper office.",
+      "p": 108
+    },
+    {
+      "q": "An office has actual savings and wants to fund a completely new project that has no existing item in the appropriations law. Which concern is most direct?",
+      "o": [
+        "Augmentation generally requires an existing deficient item",
+        "Any savings may automatically create new appropriations",
+        "A new item is required to be in a different branch",
+        "Savings can only be used to pay private debts"
+      ],
+      "a": 0,
+      "e": "The reviewer’s DAP discussion stresses that augmentation must be of an existing deficient item, along with other conditions.",
+      "p": 98
+    },
+    {
+      "q": "Congress appropriates public funds for roads through a private subdivision; the owner donates the land only afterward. Which timing rule from Pascual is most relevant?",
+      "o": [
+        "A later donation necessarily cures any defect",
+        "Public purpose is assessed at the time of appropriation",
+        "Every subdivision road is automatically private",
+        "Only the date of the next election matters"
+      ],
+      "a": 1,
+      "e": "The reviewer says the later donation did not cure the appropriation in Pascual. It contrasts Albon, where the facilities were for public use.",
+      "p": 86
+    },
+    {
+      "q": "A special appropriations bill states a public purpose but identifies neither available funds certified by the National Treasurer nor a corresponding revenue proposal. Which requirement is implicated?",
+      "o": [
+        "Article VI, Section 25(4)",
+        "Article XII’s public-land classifications",
+        "The JBC nomination rule",
+        "The period for a writ of kalikasan"
+      ],
+      "a": 0,
+      "e": "A special appropriations bill must specify its purpose and be supported by certified available funds or a corresponding revenue proposal, subject to constitutional exceptions.",
+      "p": 91
+    },
+    {
+      "q": "Congress has not passed the ensuing year’s general appropriations bill by year-end. What is the constitutional default described in the reviewer?",
+      "o": [
+        "All spending automatically continues without any legal basis",
+        "The preceding year’s general appropriations law is deemed reenacted until the new bill is passed",
+        "The President may create a new budget by decree",
+        "All special funds are automatically abolished"
+      ],
+      "a": 1,
+      "e": "Article VI, Section 25(7) provides for the deemed reenactment of the prior general appropriations law.",
+      "p": 92
+    },
+    {
+      "q": "A tax is collected for a special statutory purpose that remains unfulfilled and has not been abandoned. May its special fund be freely diverted to an unrelated purpose?",
+      "o": [
+        "Yes, any special fund automatically becomes general revenue",
+        "No, the special fund must be used for its special purpose while that purpose subsists",
+        "Yes, whenever a legislator requests it",
+        "Only if the collecting agency changes its name"
+      ],
+      "a": 1,
+      "e": "Article VI, Section 29(3) restricts use of special-purpose tax collections; a balance transfers to general funds when the purpose is fulfilled or abandoned.",
+      "p": 93
+    },
+    {
+      "q": "An executive office withdraws unobligated allotments early and declares them savings contrary to the applicable GAA definition, then transfers them across constitutional offices. Which decision is directly relevant?",
+      "o": [
+        "Araullo v. Aquino",
+        "Sema v. COMELEC",
+        "Puyat v. De Guzman",
+        "Cabanas v. Pilapil"
+      ],
+      "a": 0,
+      "e": "The reviewer says Araullo’s reconsideration left premature savings and cross-border transfers unconstitutional, along with the specified unprogrammed-fund issue.",
+      "p": 100
+    },
+    {
+      "q": "A President approves an appropriation item but vetoes a valid condition attached to that item. Which case is the reviewer’s closest comparison?",
+      "o": [
+        "Bolinao Electronics v. Valencia",
+        "Laurel v. Misa",
+        "Angara v. Electoral Commission",
+        "Gudani v. Senga"
+      ],
+      "a": 0,
+      "e": "Bolinao held that approving the item carried approval of the attached condition; the attempted partial veto was invalid.",
+      "p": 95
+    },
+    {
+      "q": "A lawyer claims Araullo requires a Treasurer’s prior certification for every transfer of savings. What correction does the reviewer make?",
+      "o": [
+        "The certification discussion concerned use of unprogrammed funds when revenue collections exceeded targets",
+        "The certification was required only for judicial appointments",
+        "The Court required a provincial plebiscite for every transfer",
+        "No certification issue was discussed"
+      ],
+      "a": 0,
+      "e": "The reviewer distinguishes the Treasurer’s certification for the use of unprogrammed funds from a blanket condition for all savings transfers.",
+      "p": 98
+    },
+    {
+      "q": "Congress passes a law ordering admission of Bar candidates whose prior applications the Supreme Court already denied, by retroactively lowering their passing marks. What is the reviewer’s separation-of-powers concern?",
+      "o": [
+        "Congress may freely reverse final judicial judgments",
+        "In re Cunanan treated the law as improperly altering the Court’s judgments",
+        "Only the Senate can admit lawyers",
+        "A Bar exam is an LGU plebiscite"
+      ],
+      "a": 1,
+      "e": "Cunanan treated retroactive statutory alteration of decided Bar results as an intrusion on judicial judgments and admission authority.",
+      "p": 101
+    },
+    {
+      "q": "A trial judge rejects a plea bargain solely because a DOJ guideline tells prosecutors to oppose it, without independently assessing the case. Which case does the reviewer identify?",
+      "o": [
+        "People v. Montierro",
+        "People v. Veridiano",
+        "Arigo v. Swift",
+        "Co Kim Cham v. Valdez Tan Keh"
+      ],
+      "a": 0,
+      "e": "Montierro requires independent judicial assessment; the DOJ guidelines addressed in Sayre are internal rules for prosecutors.",
+      "p": 106
+    },
+    {
+      "q": "A student says every “unprogrammed appropriation” is unconstitutional under Lagman. What correction is in the reviewer?",
+      "o": [
+        "Correct, the term alone makes it invalid",
+        "The reviewer says standby appropriations are not void per se; it identifies Congress’s increase over the President’s proposal as the problem",
+        "The case involved election of the Vice-President",
+        "Unprogrammed appropriations can only be established by the JBC"
+      ],
+      "a": 1,
+      "e": "The document specifically corrects the lecturer’s broad framing: the increase over the President’s proposal was the identified defect, not the mere use of unprogrammed appropriations.",
+      "p": 89
+    }
+  ],
+  [
+    {
+      "q": "What two tests apply to a delegation of legislative power?",
+      "o": [
+        "Notice and hearing",
+        "Completeness and sufficient standard",
+        "Public purpose and standing",
+        "Representation and renovation"
+      ],
+      "a": 1,
+      "e": "The law must be complete and provide a sufficient standard for the delegate.",
+      "p": 132
+    },
+    {
+      "q": "When does an ad interim appointment take effect?",
+      "o": [
+        "Immediately, subject to the CA",
+        "Only after the next election",
+        "Only after Senate approval of a bill",
+        "Never until Congress adjourns"
+      ],
+      "a": 0,
+      "e": "An ad interim appointment is made during recess and takes effect immediately, subject to the Commission on Appointments.",
+      "p": 132
+    },
+    {
+      "q": "Congress passes a statute saying an administrator may dispose of property “as he may see fit,” with no meaningful guidance. Which delegation issue is most directly raised?",
+      "o": [
+        "Sufficient standard",
+        "A two-thirds vote for treaties",
+        "A judicial vacancy",
+        "A term-limit interruption"
+      ],
+      "a": 0,
+      "e": "A delegate needs a sufficient legislative standard to guide and limit discretion. The reviewer discusses Ynot as an example.",
+      "p": 111
+    },
+    {
+      "q": "Congress authorizes an officer to impose any restrictions they consider useful, without identifying a governing policy or limits. What issue is most directly implicated?",
+      "o": [
+        "The sufficient-standard test",
+        "The judiciary’s power to conduct elections",
+        "The citizenship requirement for the Senate",
+        "The double-jeopardy rule"
+      ],
+      "a": 0,
+      "e": "Delegation generally requires both a complete law and a sufficient standard guiding and limiting the delegate. Compare Pelaez, Belgica and Ynot.",
+      "p": 110
+    },
+    {
+      "q": "The President proclaims a national emergency and, without a statutory grant, orders a private utility taken over under Article XII, Section 17. What is the key issue in David?",
+      "o": [
+        "The proclamation alone automatically grants takeover power",
+        "The State is not synonymous with the President, and the takeover clause is not self-executing",
+        "A takeover is always required after a proclamation",
+        "The courts may not examine any presidential act"
+      ],
+      "a": 1,
+      "e": "The reviewer distinguishes the President’s proclamation and calling-out powers from an independent takeover power; David treats Article XII, Section 17 as requiring statutory implementation.",
+      "p": 113
+    },
+    {
+      "q": "Congress has delegated emergency powers by law and later votes to withdraw them by resolution. Must this necessarily repeal every provision of the enabling statute?",
+      "o": [
+        "Yes, all resolutions are laws",
+        "No; the Constitution expressly permits withdrawal of the powers by resolution, distinct from repeal of a statute",
+        "No; Congress can never withdraw emergency powers early",
+        "Yes, but only a presidential proclamation can withdraw them"
+      ],
+      "a": 1,
+      "e": "Article VI, Section 23(2) authorizes withdrawal by resolution. Ang Nars separately concerns repeal or amendment of a statute by a joint resolution.",
+      "p": 115
+    },
+    {
+      "q": "An ad interim appointment is bypassed without final action on its merits. How does Matibag distinguish it from CA disapproval?",
+      "o": [
+        "Neither can ever be renewed",
+        "Both may always be renewed",
+        "A bypass may be renewed; a disapproved ad interim appointee cannot simply be extended a new appointment",
+        "Disapproval automatically confirms the appointment"
+      ],
+      "a": 2,
+      "e": "Matibag distinguishes bypass from disapproval. The reviewer’s statement on pp. 121 and 132 that reappointment after disapproval is allowed conflicts with the decision.",
+      "p": 121,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/50648"
+    },
+    {
+      "q": "An ad interim appointee serves through a special session that adjourns without CA action. Which case addresses that intervening session?",
+      "o": [
+        "Guevara v. Inocentes",
+        "Magtajas v. Pryce Properties",
+        "Mandanas v. Ochoa",
+        "Ynot v. IAC"
+      ],
+      "a": 0,
+      "e": "Guevara treated the special-session adjournment as relevant to lapse. The reviewer’s different reading of next adjournment for emergency powers is the lecturer’s interpretation.",
+      "p": 120
+    },
+    {
+      "q": "Congress is undecided about calling a constitutional convention. What vote may submit the question to the electorate?",
+      "o": [
+        "A majority of all its members",
+        "Two-thirds of voters in each province",
+        "The President’s unilateral vote",
+        "Three-fourths of all barangay officials"
+      ],
+      "a": 0,
+      "e": "Article XVII, Section 3 allows submission by a majority of all members; a two-thirds vote of all members is required to call the convention directly.",
+      "p": 123
+    },
+    {
+      "q": "A treaty permitting foreign military facilities has been concurred in by the Senate. Is a national referendum automatically required?",
+      "o": [
+        "Yes, for every such treaty",
+        "Only if Congress requires ratification by a majority of votes cast in a national referendum, alongside other constitutional requirements",
+        "No referendum may ever be held",
+        "Only if the host city council requests one"
+      ],
+      "a": 1,
+      "e": "Article XVIII, Section 25 makes a referendum a condition when Congress so requires; additional constitutional conditions must also be met.",
+      "p": 124
+    },
+    {
+      "q": "An initiative petition on a national law lacks sufficient support in one legislative district despite meeting the nationwide total. Which provision is implicated?",
+      "o": [
+        "Article VI, Section 32: at least 10% overall and at least 3% in every legislative district",
+        "Article XVII’s identical threshold for all constitutional amendments",
+        "A requirement of unanimous support in every district",
+        "A six-month limit on presidential vetoes"
+      ],
+      "a": 0,
+      "e": "The national initiative framework in Article VI, Section 32 specifies 10% overall and 3% per district. Do not substitute these for the different constitutional-amendment initiative requirements.",
+      "p": 124
+    },
+    {
+      "q": "A city passes an ordinance banning what a national statute authorizes a government corporation to do. Which case does the reviewer use to illustrate the possible conflict?",
+      "o": [
+        "Magtajas v. Pryce Properties",
+        "Akbayan v. Aquino",
+        "Guevara v. Inocentes",
+        "Araneta v. Dinglasan"
+      ],
+      "a": 0,
+      "e": "Magtajas invalidated casino ordinances conflicting with PAGCOR’s statutory authority. Whether an ordinance conflicts with a statute depends on the governing texts and facts.",
+      "p": 128
+    },
+    {
+      "q": "A statutory scheme directs local amusement tax proceeds to private film producers. What constitutional concern did the reviewer identify in FDCP v. Colon Heritage?",
+      "o": [
+        "Local taxes must accrue exclusively to the local governments",
+        "All film regulation is automatically prohibited",
+        "Only barangays may levy taxes",
+        "Customs duties are not national taxes"
+      ],
+      "a": 0,
+      "e": "The reviewer identifies Article X, Section 5’s local-tax proceeds rule and notes the Film Development Council is a government agency, not a private corporation.",
+      "p": 129
+    }
+  ],
+  [
+    {
+      "q": "Does voluntary renunciation reset the term-limit count?",
+      "o": [
+        "Always",
+        "No",
+        "Only for senators",
+        "Only if for a year"
+      ],
+      "a": 1,
+      "e": "The Constitution says voluntary renunciation is not an interruption of continuity of service.",
+      "p": 155
+    },
+    {
+      "q": "How many consecutive terms may a House member serve?",
+      "o": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "a": 2,
+      "e": "The House limit is three consecutive terms; senators have a two-term consecutive limit.",
+      "p": 155
+    },
+    {
+      "q": "An elected local official is preventively suspended for several months but retains title to office, then argues that the suspension resets the three-term count. Which is the better answer?",
+      "o": [
+        "It automatically resets the count",
+        "It does not interrupt the term because title is retained",
+        "It counts only if the official resigns voluntarily",
+        "The official receives a new term upon reinstatement"
+      ],
+      "a": 1,
+      "e": "The reviewer cites Aldovino: preventive suspension does not interrupt the continuity of the term.",
+      "p": 138
+    },
+    {
+      "q": "A vice-president succeeds as President and serves exactly four years. What does Article VII, Section 4 say about disqualification under the succession-duration clause?",
+      "o": [
+        "The clause disqualifies anyone serving at least four years",
+        "The clause disqualifies a successor who served more than four years",
+        "All successors are automatically eligible regardless of other rules",
+        "Any acting presidency bars election"
+      ],
+      "a": 1,
+      "e": "The constitutional threshold is more than four years, not four years or more. Other eligibility rules must still be considered.",
+      "p": 134
+    },
+    {
+      "q": "A mayor in a third consecutive elected term is preventively suspended, retains title, and returns to office. Does that alone reset the term count?",
+      "o": [
+        "Yes, because any involuntary absence resets the count",
+        "No, preventive suspension does not remove title and is not an effective interruption under Aldovino",
+        "Yes, if the suspension exceeds 30 days",
+        "Yes, because the vice mayor temporarily performed duties"
+      ],
+      "a": 1,
+      "e": "Aldovino distinguishes loss of title from temporary inability to exercise functions. Preventive suspension alone is not an effective interruption.",
+      "p": 138
+    },
+    {
+      "q": "An Ombudsman dismissal is executed against a governor, who loses title; the CA later reduces the penalty to suspension. Which decision addressed this kind of interruption?",
+      "o": [
+        "Tallado v. COMELEC",
+        "Simon v. CHR",
+        "Genuino v. COA",
+        "Guevara v. COMELEC on procurement"
+      ],
+      "a": 0,
+      "e": "Tallado treated the executed dismissal as involuntary interruption despite later modification. The reviewer corrects the lecturer’s assertion that the governor was exonerated.",
+      "p": 139,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/65755"
+    },
+    {
+      "q": "A municipality becomes a city with essentially the same territory and electorate during its mayor’s third term. Does conversion automatically allow an immediate fourth term?",
+      "o": [
+        "Yes, any change in legal status resets the count",
+        "No, Latasa refused to reset the count on those facts",
+        "Yes, because cities have no term limits",
+        "Only if the mayor resigns voluntarily"
+      ],
+      "a": 1,
+      "e": "Latasa held that the changed character of the same locality did not reset the mayor’s consecutive-term count.",
+      "p": 137
+    },
+    {
+      "q": "The CHR investigates a teachers’ complaint and proposes to adjudicate their administrative liability. Which distinction controls in Cariño?",
+      "o": [
+        "Investigating is the same as adjudicating",
+        "The CHR may investigate but lacks the adjudicatory power asserted there",
+        "The CHR can decide every administrative case",
+        "Only the CHR may investigate crimes"
+      ],
+      "a": 1,
+      "e": "Cariño distinguished investigation of facts from adjudication; the CHR was not created as a court or general quasi-judicial agency.",
+      "p": 140
+    },
+    {
+      "q": "A party-list group wants to substitute a nominee who neither died, became incapacitated, nor withdrew their own nomination. May it rely solely on party withdrawal under the rule challenged in Lokin?",
+      "o": [
+        "Yes, party withdrawal was an additional statutory ground",
+        "No, Lokin rejected the additional party-withdrawal ground",
+        "Yes, if the nominee refuses to resign",
+        "No substitutions are ever permitted"
+      ],
+      "a": 1,
+      "e": "The reviewer identifies Lokin as rejecting a COMELEC-added ground of withdrawal by the party; the case addressed the statutory grounds in R.A. 7941.",
+      "p": 145
+    },
+    {
+      "q": "A genuinely interpretative rule merely clarifies existing law and does not impose a new obligation. Must it invariably be published and filed with ONAR?",
+      "o": [
+        "Yes, every government document must be both published and filed",
+        "No; interpretative and internal rules may be excepted, depending on substance and applicable law",
+        "No, legislative rules are always exempt too",
+        "Yes, unless the agency says publication is inconvenient"
+      ],
+      "a": 1,
+      "e": "Courts recognize exceptions for genuine interpretative and internal rules. Do not treat the reviewer’s broad ONAR statement as applying to every issuance.",
+      "p": 145,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/62008"
+    },
+    {
+      "q": "A candidate files a COC and a rival challenges false material statements. Which point about the Section 78 filing period should be handled with care?",
+      "o": [
+        "Only the lecturer’s five-day rule is universally binding",
+        "Fermin discussed 25 days from COC filing and rejected an older five-day rule, but later decisions also recited a five-day limitation",
+        "There is never any filing period",
+        "The period is automatically six months"
+      ],
+      "a": 1,
+      "e": "Fermin and later decisions including Munder present a tension in the reviewer’s categorical account. Check current rules and controlling precedent rather than using a flashcard as filing advice.",
+      "p": 144,
+      "primary": "https://lawphil.net/judjuris/juri2011/oct2011/gr_194076_2011.html"
+    },
+    {
+      "q": "A law makes Cabinet secretaries ex officio members of a government corporation’s board. Can the board necessarily rely on their status as presidential alter egos to claim presidential reorganization authority?",
+      "o": [
+        "Yes, every board vote is automatically a presidential act",
+        "No; Manalang-Demigillo distinguishes service by statutory ex officio designation from presidential designation",
+        "Yes, if any secretary votes in favor",
+        "No board can reorganize even when its charter authorizes it"
+      ],
+      "a": 1,
+      "e": "The secretaries sat by operation of law; qualified political agency did not provide the claimed power. Reorganization was nevertheless upheld under the charter.",
+      "p": 142
+    },
+    {
+      "q": "An agency’s legislative rule changes public obligations but was neither published nor filed when applicable law required both. Which issue is raised?",
+      "o": [
+        "The rule necessarily took effect when agency staff learned it",
+        "Proper promulgation and effectivity, with publication and applicable ONAR filing requirements",
+        "Only the location of the agency building",
+        "The constitutionality of every administrative rule"
+      ],
+      "a": 1,
+      "e": "Distinguish legislative rules from genuine interpretative or internal rules, and check which publication and filing requirements apply.",
+      "p": 145
+    },
+    {
+      "q": "A public official asks the CA to review an appealable final Ombudsman administrative disciplinary decision. Which route does the reviewer generally identify?",
+      "o": [
+        "Rule 43 review in the Court of Appeals",
+        "An automatic direct appeal to the Senate",
+        "A criminal trial in the Supreme Court",
+        "Rule 64 for every Ombudsman action"
+      ],
+      "a": 0,
+      "e": "Appealable administrative disciplinary decisions generally go to the CA under Rule 43; criminal probable-cause determinations and interlocutory orders have different routes.",
+      "p": 138
+    },
+    {
+      "q": "A litigant bypasses an agency with specialized competence and sues immediately; the issue is one entrusted for initial agency determination. What doctrine is most directly implicated?",
+      "o": [
+        "Primary jurisdiction or prior resort",
+        "Double jeopardy",
+        "Presidential immunity from suit",
+        "Legislative apportionment"
+      ],
+      "a": 0,
+      "e": "Primary jurisdiction or prior resort concerns seeking the agency’s initial expertise. Exhaustion instead concerns pursuing available remedies within the administrative system before court review.",
+      "p": 152
+    }
+  ],
+  [
+    {
+      "q": "Which class of public land may be alienated?",
+      "o": [
+        "National parks",
+        "Mineral lands",
+        "Forest lands",
+        "Agricultural lands"
+      ],
+      "a": 3,
+      "e": "Only agricultural lands of the public domain may be alienated.",
+      "p": 178
+    },
+    {
+      "q": "What is the constitutional maximum term of a public utility franchise?",
+      "o": [
+        "25 years",
+        "50 years",
+        "75 years",
+        "100 years"
+      ],
+      "a": 1,
+      "e": "Article XII, Section 11 limits a public utility franchise to 50 years.",
+      "p": 178
+    },
+    {
+      "q": "A proposed public utility franchise grants exclusive operation for 75 years. Which objection is most direct under Article XII, Section 11?",
+      "o": [
+        "A franchise must be exclusive",
+        "A franchise cannot exceed 50 years and cannot be exclusive",
+        "A franchise must be perpetual",
+        "A franchise cannot ever be amended"
+      ],
+      "a": 1,
+      "e": "The constitutional text prohibits exclusive franchises and terms longer than 50 years, and retains power to amend, alter or repeal.",
+      "p": 165
+    },
+    {
+      "q": "A corporation operating a public utility has 60% Filipino ownership of director-voting shares, but Filipinos own less than 60% of all outstanding shares. Is voting control alone sufficient under the Roy framework?",
+      "o": [
+        "Yes, nonvoting shares are always irrelevant",
+        "No; the test upheld in Roy also measures the Filipino share of total outstanding stock",
+        "Yes, if the corporate name sounds Filipino",
+        "No corporation may operate a public utility"
+      ],
+      "a": 1,
+      "e": "Roy applied the percentage separately to voting shares and to all outstanding shares. The reviewer’s statement excluding preferred nonvoting shares is overbroad.",
+      "p": 157,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/62643"
+    },
+    {
+      "q": "A seismic exploration agreement gives a Philippine company and two foreign corporations equal participation, but is not a qualifying foreign-assistance agreement. Which decision addresses the JMSU?",
+      "o": [
+        "Ocampo v. Arroyo",
+        "Lung Center v. Quezon City",
+        "Liban v. Gordon",
+        "Espina v. Zamora"
+      ],
+      "a": 0,
+      "e": "Ocampo invalidated the particular undertaking. Article XII separately permits qualifying presidential technical or financial assistance agreements for specified large-scale resources.",
+      "p": 159,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69215"
+    },
+    {
+      "q": "A proposed agreement with a foreign-owned company concerns large-scale petroleum exploration. Which constitutional pathway may apply?",
+      "o": [
+        "A presidential technical or financial assistance agreement meeting Section 2 safeguards",
+        "An unconditional contract by any local official with no notice",
+        "An agreement automatically valid because all petroleum is privately owned",
+        "No agreement with any foreign corporation is ever possible"
+      ],
+      "a": 0,
+      "e": "Article XII, Section 2 permits a specified presidential agreement subject to statutory, constitutional, State-control and congressional-notice requirements.",
+      "p": 160
+    },
+    {
+      "q": "Land classified as forest has no trees and is claimed by a private buyer. Is the absence of trees alone enough to make it alienable?",
+      "o": [
+        "Yes, all treeless land is private",
+        "No, legal classification and valid release or other proven rights matter",
+        "Yes, if the buyer intends farming",
+        "No land can ever be classified as agricultural"
+      ],
+      "a": 1,
+      "e": "Forest classification does not automatically change when trees are removed. Check classification, evidence, and any established native-title or other rights.",
+      "p": 162
+    },
+    {
+      "q": "For covered judicial confirmation of title under the amended property registration law, is a separate express declaration of patrimonial status invariably required in addition to an alienable-and-disposable classification?",
+      "o": [
+        "Yes, in every case without exception",
+        "No; Pasig Rizal explains no further declaration is required for the covered confirmation framework",
+        "No proof of classification is ever needed",
+        "Only an unsigned sketch is required"
+      ],
+      "a": 1,
+      "e": "The reviewer’s blanket statement is overbroad under Pasig Rizal. Actual public-use reservations and statutory proof requirements still matter.",
+      "p": 162,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69073"
+    },
+    {
+      "q": "A foreign lessee signs documents that together strip the Filipino landowner of virtually all rights of ownership. Which concern is illustrated by Lui She and Fullido?",
+      "o": [
+        "The arrangement may indirectly circumvent the constitutional land-ownership restriction",
+        "Every lease is automatically a sale",
+        "Foreigners can never occupy any building",
+        "A lease always overrides the Constitution"
+      ],
+      "a": 0,
+      "e": "Courts look at the whole arrangement. A bona fide lawful lease differs from a scheme transferring virtual ownership to a constitutionally ineligible alien.",
+      "p": 163
+    },
+    {
+      "q": "A former naturalized Filipino later loses citizenship and invokes Article XII, Section 8 to buy private land. What threshold issue does the reviewer identify?",
+      "o": [
+        "The provision is for former natural-born citizens, subject to law",
+        "Any former citizen qualifies automatically",
+        "Only corporations can qualify",
+        "A former citizen may always acquire unlimited land"
+      ],
+      "a": 0,
+      "e": "Section 8 specifically addresses a natural-born citizen who has lost Philippine citizenship; statutory limits and other applicable rights must also be checked.",
+      "p": 164
+    },
+    {
+      "q": "A utility franchise is exclusive and lasts 75 years. Which constitutional limitation is implicated?",
+      "o": [
+        "It must be exclusive for 75 years",
+        "It cannot be exclusive or longer than 50 years",
+        "It is limited to 25 years with mandatory renewal",
+        "All franchises are forbidden"
+      ],
+      "a": 1,
+      "e": "Article XII, Section 11 prohibits exclusivity and terms longer than fifty years, and makes authorizations subject to amendment, alteration or repeal for the common good.",
+      "p": 165
+    },
+    {
+      "q": "A senator resigns halfway through the elected term and is appointed to an office created during that same term. What distinction is central?",
+      "o": [
+        "Resignation ends the elected term itself",
+        "The appointment remains forbidden during that elected term despite resignation",
+        "Resignation makes every appointment valid",
+        "The constitutional rule covers only private employment"
+      ],
+      "a": 1,
+      "e": "The forbidden-office clause is tied to the term for which elected. Resignation ends tenure, not the fixed term of the elected office.",
+      "p": 167
+    },
+    {
+      "q": "A government temporarily directs a business affected with public interest during a national emergency. Which provision is the most direct starting point?",
+      "o": [
+        "Article XII, Section 17, subject to governing law",
+        "Article XII, Section 18 as an automatic permanent sale",
+        "Article XII, Section 20 on board qualifications",
+        "Article VI, Section 24 on origination of bills"
+      ],
+      "a": 0,
+      "e": "Section 17 concerns temporary takeover or direction; Section 18 addresses transfer to public ownership upon just compensation. The provision is not a blank check for unilateral action.",
+      "p": 169
+    },
+    {
+      "q": "A statute requires a court to fix compensation at the lower of two government valuations, with no independent judicial assessment. Which case addresses that problem?",
+      "o": [
+        "EPZA v. Dulay",
+        "Lokin v. COMELEC",
+        "Socrates v. COMELEC",
+        "Simon v. CHR"
+      ],
+      "a": 0,
+      "e": "Just compensation is ultimately a judicial determination. Dulay invalidated a mechanical valuation rule that displaced judicial assessment.",
+      "p": 176
+    },
+    {
+      "q": "A charitable hospital leases part of its building to private businesses. Does the entire property necessarily qualify for constitutional real-property tax exemption?",
+      "o": [
+        "Yes, charitable ownership automatically exempts all uses",
+        "No; actual, direct and exclusive use of each relevant portion matters",
+        "Yes, provided the hospital has any nonprofit purpose",
+        "No charitable property can ever be exempt"
+      ],
+      "a": 1,
+      "e": "Lung Center distinguished portions actually used for charitable purposes from portions leased for commercial use.",
+      "p": 176
+    }
+  ],
+  [
+    {
+      "q": "A writ of kalikasan addresses environmental damage affecting inhabitants in at least:",
+      "o": [
+        "One barangay",
+        "Two or more cities or provinces",
+        "One building",
+        "Every region of the Philippines"
+      ],
+      "a": 1,
+      "e": "The required magnitude covers inhabitants in two or more cities or provinces, with the other requisites present.",
+      "p": 202
+    },
+    {
+      "q": "What does POA refer to in the reviewer’s electoral tribunal discussion?",
+      "o": [
+        "Petition, objection, appeal",
+        "Proclamation, oath, assumption",
+        "Prosecution, order, acquittal",
+        "Power, office, authority"
+      ],
+      "a": 1,
+      "e": "POA is the reviewer’s mnemonic for proclamation, proper oath and assumption.",
+      "p": 202
+    },
+    {
+      "q": "Residents allege unlawful environmental damage affecting inhabitants of two cities. Which extraordinary remedy is the most directly relevant, subject to its other requirements?",
+      "o": [
+        "Writ of kalikasan",
+        "Quo warranto",
+        "A legislative veto",
+        "A certificate of candidacy"
+      ],
+      "a": 0,
+      "e": "The writ of kalikasan addresses qualifying actual or threatened environmental damage affecting inhabitants in two or more cities or provinces.",
+      "p": 183
+    },
+    {
+      "q": "An agency says minors cannot sue for forest protection because future generations do not yet exist. Which principle did Oposa recognize?",
+      "o": [
+        "Intergenerational responsibility supports standing in the environmental class suit",
+        "Only property owners can bring environmental suits",
+        "Future generations have no relevance to ecological rights",
+        "The case established a general right to facially challenge any statute"
+      ],
+      "a": 0,
+      "e": "Oposa recognized the minors’ standing for themselves and succeeding generations in an environmental class suit. It was not a general facial-challenge ruling.",
+      "p": 180,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/14/57726"
+    },
+    {
+      "q": "A conscientious objector is denied PhilHealth accreditation solely for failing to render the statutory reproductive-health pro bono service. How did Imbong qualify the requirement?",
+      "o": [
+        "It applied without exception to all objectors",
+        "The Court invalidated it insofar as it affected conscientious objectors seeking accreditation",
+        "It abolished PhilHealth",
+        "The Court held the entire RH law unconstitutional"
+      ],
+      "a": 1,
+      "e": "Imbong’s dispositive ruling includes this qualification; the reviewer’s broad VALID description omits it.",
+      "p": 181,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/23/62275"
+    },
+    {
+      "q": "A petition alleges unlawful environmental degradation threatening the health of inhabitants of two cities. Is having only one petitioner automatically fatal to a writ of kalikasan?",
+      "o": [
+        "Yes, it always requires at least two petitioners",
+        "No; one eligible petitioner can proceed if the other requirements, including geographic magnitude, are established",
+        "Yes, unless the petitioner is the President",
+        "No environmental evidence is necessary"
+      ],
+      "a": 1,
+      "e": "The geographic requirement concerns the magnitude of harm, not a minimum of two petitioners. The claim still needs the other elements and substantial evidence.",
+      "p": 183
+    },
+    {
+      "q": "A proclaimed House candidate has not taken a proper oath or assumed office. A pending eligibility challenge is before COMELEC. Which framework is relevant?",
+      "o": [
+        "Reyes asks whether valid proclamation, proper oath and assumption are present",
+        "Proclamation always transfers every matter immediately to HRET",
+        "HRET never decides member qualification contests",
+        "An oath before any person necessarily suffices regardless of rules"
+      ],
+      "a": 0,
+      "e": "Reyes applies the POA framework; examine validity, the actual dispute, applicable rules and subsequent case law.",
+      "p": 186
+    },
+    {
+      "q": "A mayoral candidate born with Philippine and foreign citizenship is challenged solely because of involuntary dual citizenship at birth. Is automatic disqualification correct?",
+      "o": [
+        "Yes, Section 40(d) prohibits all dual citizenship without exception",
+        "No; Mercado construed the provision as addressing dual allegiance, not mere dual citizenship",
+        "Yes, unless the candidate owns land",
+        "No, citizenship is never relevant to candidacy"
+      ],
+      "a": 1,
+      "e": "Mercado distinguishes dual citizenship from dual allegiance. Additional requirements under R.A. 9225 may apply to someone who reacquired citizenship after foreign naturalization.",
+      "p": 188,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/37660"
+    },
+    {
+      "q": "A candidate makes an incorrect COC statement, but the challenged fact is not material to eligibility and intent to deceive is not established. Which Section 78 element is missing?",
+      "o": [
+        "A material false eligibility representation and the required intent",
+        "Any criminal conviction",
+        "The number of campaign posters",
+        "Proof that a second placer wishes to serve"
+      ],
+      "a": 0,
+      "e": "Section 78 is not a catch-all for every inaccurate detail; its materiality and intent requirements must be addressed.",
+      "p": 190
+    },
+    {
+      "q": "A candidate attempts substitution after a final Section 78 cancellation of the original candidate’s COC. What problem did Tagolino identify?",
+      "o": [
+        "The original person was deemed not a valid candidate to substitute",
+        "Substitution is always allowed for anyone",
+        "A substitute can only run for President",
+        "Cancellation automatically creates a new political party"
+      ],
+      "a": 0,
+      "e": "Tagolino distinguished cancellation of a certificate from an ordinary valid candidacy followed by a permissible ground for substitution.",
+      "p": 194
+    },
+    {
+      "q": "In an automated election, voters shade the oval for a similarly named candidate later declared a nuisance. Does the vote automatically transfer to the bona fide candidate?",
+      "o": [
+        "Always, under Santos",
+        "No; Amutan rejected automatic crediting of the nuisance candidate’s votes in automated elections",
+        "Only the number of ballots determines transfer",
+        "All votes for the bona fide candidate are canceled"
+      ],
+      "a": 1,
+      "e": "Amutan treated votes cast for the nuisance candidate as stray in the automated-election context. It distinguished genuinely ambiguous manual ballots.",
+      "p": 195,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/70511"
+    },
+    {
+      "q": "A winning local mayor’s certificate is canceled under Section 78, resulting in a permanent vacancy. Does the runner-up automatically become mayor under Mangudadatu?",
+      "o": [
+        "Yes, invariably",
+        "No; the LGC succession framework applies to the covered local office",
+        "Yes, because a canceled candidate is always replaced by the second placer",
+        "No person may ever fill the position"
+      ],
+      "a": 1,
+      "e": "Mangudadatu abandoned the second-placer approach for covered local offices. The 2026 clarification did not decide national-office application.",
+      "p": 197,
+      "primary": "https://sc.judiciary.gov.ph/press-briefer-august-27-2026/"
+    },
+    {
+      "q": "A nominee for a sectoral party does not belong to the represented sector but has a track record of advocacy for it. Is sector membership the only possible path under Atong Paglaum?",
+      "o": [
+        "Yes, membership is always the sole test",
+        "No; belonging to the sector or having an advocacy track record can satisfy the stated nominee relationship",
+        "No nominee qualifications exist",
+        "Only national parties may have nominees"
+      ],
+      "a": 1,
+      "e": "The Court’s sectoral-nominee parameter uses an alternative. Other statutory qualifications and group requirements still apply.",
+      "p": 198,
+      "primary": "https://elibrary.judiciary.gov.ph/assets/pdf/philrep/2013/G.R.%20No.%20203766.pdf"
+    },
+    {
+      "q": "A party-list seat becomes vacant, and an eligible next nominee remains on the original list. Is a special district election required to fill that seat?",
+      "o": [
+        "Yes, always",
+        "No; the next nominee in order serves the unexpired term, subject to the statute",
+        "Yes, and all voters elect the individual nationwide",
+        "The seat must remain vacant for the rest of the term"
+      ],
+      "a": 1,
+      "e": "R.A. 7941 Section 16 supplies the nominee succession mechanism; additional nominees may be submitted when the list is exhausted.",
+      "p": 199,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/3614"
+    },
+    {
+      "q": "A party-list organization wins less than two percent of the vote. Is it automatically barred from every seat under BANAT?",
+      "o": [
+        "Yes, two percent is a universal threshold for every allocation",
+        "No; the two-percent threshold guarantees a first-round seat, but qualifying groups below it may receive seats in the later allocation",
+        "Yes, unless it wins ten percent",
+        "No, each organization receives three seats"
+      ],
+      "a": 1,
+      "e": "BANAT distinguished the guaranteed-seat threshold from the additional-seat allocation and retained the three-seat cap.",
+      "p": 199,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/14/49385"
+    }
+  ],
+  [
+    {
+      "q": "Which is NOT a traditional requisite for judicial review?",
+      "o": [
+        "Actual case",
+        "Standing",
+        "A unanimous legislature",
+        "The constitutional question is necessary to the case"
+      ],
+      "a": 2,
+      "e": "The four are actual case, standing, earliest opportunity and lis mota.",
+      "p": 226
+    },
+    {
+      "q": "What does the operative fact doctrine address?",
+      "o": [
+        "Effects of a law before it was declared unconstitutional",
+        "How a bill originates",
+        "The length of an EEZ",
+        "The appointment of JBC members"
+      ],
+      "a": 0,
+      "e": "In appropriate circumstances, past effects may be recognized for fairness and equity.",
+      "p": 228
+    },
+    {
+      "q": "A law raising congressional salaries is approved by incumbent senators and representatives. When can the increase take effect?",
+      "o": [
+        "Immediately upon publication",
+        "Only after the full term of all members approving it has expired",
+        "After the next House committee hearing",
+        "After the President appoints a new JBC"
+      ],
+      "a": 1,
+      "e": "Article VI, Section 10 delays the increase until the full term of all members of both Houses approving it has expired.",
+      "p": 211
+    },
+    {
+      "q": "A sitting House member’s natural-born citizenship is challenged after the ordinary HRET filing period. What did Limkaichong hold?",
+      "o": [
+        "Citizenship may be challenged during tenure before the HRET under the rule discussed",
+        "Only the Solicitor General can bring a Rule 66 action",
+        "COMELEC permanently retains sole jurisdiction over members",
+        "All eligibility questions are forever barred after ten days"
+      ],
+      "a": 0,
+      "e": "Limkaichong treated citizenship as continuing and directed the challenge to HRET, not a default Rule 66 action.",
+      "p": 206,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/49500"
+    },
+    {
+      "q": "A student says Sereno changed every Rule 66 filing period to one year after discovery. What is the better answer?",
+      "o": [
+        "Correct, without any exception",
+        "Incorrect; Sereno distinguished State prescription and discussed discovery, while the rule also specifies ordinary accrual periods",
+        "Correct, but only for election protests",
+        "The Solicitor General can never bring quo warranto"
+      ],
+      "a": 1,
+      "e": "The majority addressed the State’s position and discovery separately; do not use an oversimplified formula for real filing decisions.",
+      "p": 206,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/64003"
+    },
+    {
+      "q": "A party-list group failed to win two percent in one election and did not participate in the next. May COMELEC automatically combine these as the two identical failures under Section 6(8)?",
+      "o": [
+        "Yes, every kind of failure is interchangeable",
+        "No; PGBI treated the two statutory alternatives separately",
+        "Yes, because every group under two percent must be delisted",
+        "No party-list registration can ever be canceled"
+      ],
+      "a": 1,
+      "e": "PGBI rejected the mixed-ground approach and construed the vote ground in light of BANAT’s additional-seat rules.",
+      "p": 207,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/53926"
+    },
+    {
+      "q": "A group submits altered photographs to prove its group advocacy track record. Why did the Court annul cancellation in Abang Lingkod?",
+      "o": [
+        "False statements can never be relevant to registration",
+        "The particular group track record was not a material qualification in that proceeding",
+        "The Court found the photographs unaltered",
+        "Only individuals can be investigated"
+      ],
+      "a": 1,
+      "e": "The Court accepted the finding of alteration but found the represented group track record immaterial under the governing framework. Material falsehoods can still matter.",
+      "p": 209,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/56341"
+    },
+    {
+      "q": "A party-list representative shifts sectoral affiliation within the same organization less than six months before an election. Does staying in the same party automatically avoid Section 15?",
+      "o": [
+        "Yes, because the party name did not change",
+        "No; Amores held that a sectoral change within a multi-sector organization can trigger the statutory rule",
+        "Yes, if the nominee is over 30",
+        "No, because all party-list representation is forbidden"
+      ],
+      "a": 1,
+      "e": "Amores applied the party or sectoral affiliation language and the six-month requirement to the new sector.",
+      "p": 210,
+      "primary": "https://lawphil.net/judjuris/juri2010/jun2010/gr_189600_2010.html"
+    },
+    {
+      "q": "A Senate and House pass a salary increase in 2002, with approving senators whose terms expire in 2007. When can the increase take effect?",
+      "o": [
+        "Immediately on passage",
+        "After expiration of the full terms of all members who approved it",
+        "As soon as the House term ends in 2004",
+        "On the date the National Treasurer signs a certificate"
+      ],
+      "a": 1,
+      "e": "Article VI Section 10 refers to the full term of all approving members of both Houses; the illustration depends on who approved the law.",
+      "p": 211
+    },
+    {
+      "q": "A President designates a brother as acting head of an office covered by the relevant nepotism prohibition. Does calling it an acting designation automatically avoid the rule?",
+      "o": [
+        "Yes, labels always control",
+        "No; Laurel treated an acting designation as covered by the applicable civil-service nepotism rule",
+        "Yes, but only for relatives",
+        "No; no relative can ever hold any public office"
+      ],
+      "a": 1,
+      "e": "Laurel addressed a civil-service designation, not directly the constitutional presidential-nepotism clause. Check the specific office and rule.",
+      "p": 213
+    },
+    {
+      "q": "A Cabinet secretary receives a second position by appointment. It is somewhat related to the department and has no added salary, but is not an ex officio duty required by the primary office. Is that enough under Civil Liberties Union?",
+      "o": [
+        "Yes, any relationship is sufficient",
+        "No; the ex officio and primary-function requirements are also important",
+        "Yes, provided the position is temporary",
+        "No Cabinet secretary may carry out any additional duty"
+      ],
+      "a": 1,
+      "e": "An appropriate ex officio statutory duty must be required by the official’s primary functions; mere relatedness or absence of pay is insufficient.",
+      "p": 216,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/43548"
+    },
+    {
+      "q": "A constitutional commissioner is placed on a GOCC board ex officio with no added pay. Which comparison is most relevant?",
+      "o": [
+        "Funa v. CSC applied Article IX-A Section 2 and commission independence",
+        "The general executive ex officio rule automatically saves all such appointments",
+        "A commissioner is outside the Constitution",
+        "The only question is whether a salary is paid"
+      ],
+      "a": 0,
+      "e": "Funa applied the stricter constitutional-commission prohibition; executive cases do not automatically control.",
+      "p": 218
+    },
+    {
+      "q": "During the presidential appointment ban, a vacancy in an executive position threatens public safety. Which textually recognized exception may apply?",
+      "o": [
+        "A permanent appointment to any office",
+        "A temporary executive appointment when continued vacancy would prejudice public service or endanger public safety",
+        "Any appointment made in the last month of a term",
+        "An appointment without a vacant office"
+      ],
+      "a": 1,
+      "e": "Article VII Section 15 specifies a temporary executive appointment under those conditions. Judicial appointments are addressed separately in De Castro.",
+      "p": 219
+    },
+    {
+      "q": "A presidential appointment paper is signed before the ban but the appointee accepts it during the prohibited period. Which case requires examining completion?",
+      "o": [
+        "Velicaria-Garafil",
+        "Tijam",
+        "Malabang",
+        "PGBI"
+      ],
+      "a": 0,
+      "e": "The case considered authority, transmittal, vacancy and receipt with acceptance by a qualified appointee. Timing and any applicable exception matter.",
+      "p": 221,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/60717"
+    },
+    {
+      "q": "The JBC submits rigid separate shortlists for six simultaneous vacancies in the same collegiate court. The President selects nominees across the lists. What did Aguinaldo hold?",
+      "o": [
+        "The clustering was unconstitutional and the challenged appointments valid",
+        "The clustering and all appointments were valid without qualification",
+        "The clustering was valid but cross-list appointments void",
+        "The JBC has no role in judicial nominations"
+      ],
+      "a": 0,
+      "e": "Aguinaldo rejected restrictive clustering and upheld the Sandiganbayan appointments. It involved six new positions, not the lecture’s retirement hypothetical.",
+      "p": 223,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/62539"
+    },
+    {
+      "q": "A defendant contends a penal provision gives inadequate notice of prohibited conduct as applied to them. Must a court reject the argument solely because it is a vagueness challenge to a penal statute?",
+      "o": [
+        "Yes, no vagueness argument may ever involve a penal law",
+        "No; facial-review limits do not bar every as-applied due-process vagueness argument",
+        "Yes, unless the defendant is wealthy",
+        "No; every penal statute is automatically vague"
+      ],
+      "a": 1,
+      "e": "Distinguish facial overbreadth or vagueness review from as-applied fair-notice analysis; Universal Robina discusses the distinction.",
+      "p": 225,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/69084"
+    },
+    {
+      "q": "An accused is entitled to acquittal because the prosecution failed to establish the required chain of custody. A constitutional attack on the statute is also raised. What does Palencia illustrate?",
+      "o": [
+        "Constitutional avoidance: decide the case on the sufficient evidentiary ground",
+        "Always decide every constitutional argument first",
+        "Dismiss the entire criminal case without examining evidence",
+        "Declare all penal statutes invalid"
+      ],
+      "a": 0,
+      "e": "A court ordinarily avoids an unnecessary constitutional ruling when an adequate nonconstitutional ground resolves the case.",
+      "p": 226
+    },
+    {
+      "q": "A municipality created by an invalid executive order asks to be recognized as a de facto municipality solely under operative fact. What happened in Malabang?",
+      "o": [
+        "The municipality was saved in its entirety",
+        "The Court refused to recognize it as a de facto municipality while recognizing prior acts may have equitable consequences",
+        "All public acts for years were automatically erased without analysis",
+        "The Constitution requires towns to be created by executive order"
+      ],
+      "a": 1,
+      "e": "The doctrine is not a blanket validation of the invalid governmental entity.",
+      "p": 228
+    },
+    {
+      "q": "A student says the Court in Hacienda Luisita declared the stock-distribution statute unconstitutional and chose the 2011 date of taking. Which answer is accurate?",
+      "o": [
+        "Both are correct",
+        "The Court affirmed revocation, applied operative-fact reasoning to the approval, and fixed the 1989 taking date in that case",
+        "The taking date was always 2005 for all land",
+        "Operative fact can never apply to an executive act"
+      ],
+      "a": 1,
+      "e": "The Court did not decide Section 31’s constitutionality as the lis mota, and the November 21, 1989 date was case-specific.",
+      "p": 229,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/32588"
+    },
+    {
+      "q": "A law distinguishes BSP rank-and-file staff from comparable employees in other government financial institutions only after later charters alter the legal setting. What doctrine is illustrated?",
+      "o": [
+        "Relative constitutionality",
+        "Automatic amendment of the Constitution",
+        "Res judicata always requires a second final decision",
+        "Political questions bar all equal-protection claims"
+      ],
+      "a": 0,
+      "e": "The 2004 Central Bank Employees decision found a classification valid when enacted but later discriminatory in light of materially changed circumstances.",
+      "p": 231,
+      "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/45406"
+    }
+  ],
+  [
+    {
+      "q": "What power does the Supreme Court exercise over the JBC?",
+      "o": [
+        "General supervision",
+        "Unlimited control",
+        "No constitutional power",
+        "Power to appoint all members"
+      ],
+      "a": 0,
+      "e": "The Constitution provides general supervision, not control.",
+      "p": 237
+    },
+    {
+      "q": "A replacement for a constitutional commissioner generally serves:",
+      "o": [
+        "A fresh seven-year term",
+        "The unexpired portion of the predecessor’s term",
+        "A temporary term of one year",
+        "At the President’s pleasure"
+      ],
+      "a": 1,
+      "e": "The replacement serves only the unexpired portion, preserving the staggered scheme.",
+      "p": 242
+    },
+    {
+      "q": "A constitutional commissioner dies before the end of a seven-year term. The President appoints a replacement for a new seven-year term. What is the central objection?",
+      "o": [
+        "The vacancy can never be filled",
+        "The replacement serves only the predecessor’s unexpired term",
+        "The replacement must serve ten years",
+        "The replacement may serve only in an acting capacity"
+      ],
+      "a": 1,
+      "e": "Filling the unexpired portion preserves the constitutional staggered-term scheme; acting or temporary appointments are prohibited.",
+      "p": 242
+    },
+    {
+      "q": "A student says only the presiding division chair signs the constitutional consultation certification. What does the reviewer’s correction say?",
+      "o": [
+        "The Chief Justice signs the certification, and the division chair also signs an attestation",
+        "Only the ponente signs",
+        "No certification is needed for a division",
+        "Only the clerk signs"
+      ],
+      "a": 0,
+      "e": "The reviewer quotes Article VIII Section 13 and distinguishes the Chief Justice certification from the division chair’s attestation.",
+      "p": 238
+    },
+    {
+      "q": "A trial court misses the period to decide a case. What is the effect?",
+      "o": [
+        "The court automatically loses jurisdiction",
+        "It must still decide, and delay may entail responsibility or discipline",
+        "The case is automatically dismissed",
+        "The parties must start over"
+      ],
+      "a": 1,
+      "e": "The reviewer says a missed period does not oust jurisdiction; the case must be decided without further delay.",
+      "p": 240
+    },
+    {
+      "q": "Must the first commissioners all have been appointed on the same day to maintain the staggered scheme?",
+      "o": [
+        "Yes, the appointments must all be made on the same day",
+        "No; the reviewer notes the common term start, not necessarily simultaneous appointment",
+        "No, staggered terms are unconstitutional",
+        "Only COMELEC needs a common start"
+      ],
+      "a": 1,
+      "e": "The source corrects the lecturer’s same-appointment-day formulation; Gaminde identifies the common start as February 2, 1987.",
+      "p": 243
+    },
+    {
+      "q": "A commissioner has two years left in the original term and seeks an accidental chair vacancy with four years left. Under the lecturer’s illustration?",
+      "o": [
+        "Eligible because all promotions are allowed",
+        "Not eligible: the original term cannot accommodate the four-year balance",
+        "Eligible for a fresh seven-year term",
+        "The remaining two years are irrelevant"
+      ],
+      "a": 1,
+      "e": "The lecturer says the original term must accommodate the chair’s remaining term and the commissioner must resign first.",
+      "p": 245
+    },
+    {
+      "q": "Newspapers are compelled to donate print space, and broadcasters must provide specified airtime. How does the reviewer contrast the cases?",
+      "o": [
+        "Both are automatically valid takings",
+        "PPI found free newspaper space a taking without compensation; TELEBAP upheld the broadcast requirement as regulation",
+        "Both involve no property at all",
+        "PPI concerned airtime and TELEBAP newspapers"
+      ],
+      "a": 1,
+      "e": "The source contrasts privately owned newspaper space with the broadcasting-frequency and franchise rationale in TELEBAP.",
+      "p": 248
+    },
+    {
+      "q": "A government employee is suspended for exactly 30 days as discipline. What correction does the reviewer emphasize?",
+      "o": [
+        "Only less than 30 days may be final",
+        "The cited rule covers up to and including 30 days, subject to the described remedies and exceptions",
+        "Every 30-day suspension must go straight to the Supreme Court",
+        "No administrative discipline is possible"
+      ],
+      "a": 1,
+      "e": "The reviewer corrects the lecturer’s “less than” formulation to “not more than” and notes reconsideration and a due-process exception.",
+      "p": 249
+    },
+    {
+      "q": "What purposes support preventive suspension pending investigation?",
+      "o": [
+        "Punishment before a finding of guilt",
+        "Preventing interference with evidence and witnesses",
+        "Automatically dismissing the respondent",
+        "Increasing the penalty on appeal"
+      ],
+      "a": 1,
+      "e": "The source characterizes preventive suspension as nonpunitive and protective of the investigation.",
+      "p": 249
+    },
+    {
+      "q": "The agency orders preventive suspension solely because a qualifying charge exists, without a substantiated reason for risk to proceedings. What does the reviewer say the 2025 RACCS requires?",
+      "o": [
+        "The charge alone is always enough",
+        "Both a qualifying charge and substantiated risk from continued presence",
+        "A final criminal conviction first",
+        "Only the employee’s consent"
+      ],
+      "a": 1,
+      "e": "The reviewer describes both conditions and also requires a formal charge or notice of charge.",
+      "p": 250
+    },
+    {
+      "q": "A co-worker files a complaint that leads to an administrative notice. How does the reviewer correct the lecturer’s distinction?",
+      "o": [
+        "A co-worker is always treated as an internal formal charge",
+        "The 2025 rule distinguishes a complaint by someone other than the disciplining authority from the authority’s own charge",
+        "The complaint is automatically criminal",
+        "A notice can never follow an ex parte evaluation"
+      ],
+      "a": 1,
+      "e": "The source explains that a co-worker’s complaint can result in a notice of charge under the 2025 RACCS.",
+      "p": 252
+    },
+    {
+      "q": "An officer is exonerated after a valid preventive suspension pending investigation. Is back pay automatic for that valid period?",
+      "o": [
+        "Yes, in every case",
+        "No, the reviewer’s general rule says a valid preventive investigation suspension is not compensable even after exoneration",
+        "Yes, but only for 90 days",
+        "Only if no appeal is taken"
+      ],
+      "a": 1,
+      "e": "The source distinguishes valid investigation suspension from invalid orders and enforced penalties pending appeal.",
+      "p": 252
+    },
+    {
+      "q": "After an officer spends years out pending appeal, dismissal is reduced to a two-year suspension. What does the reviewer caution?",
+      "o": [
+        "The two-year penalty can be treated as served, but back salaries for any excess are not automatically established",
+        "Every excess day must always be paid",
+        "The original dismissal necessarily stays in effect",
+        "No time out can ever count toward the penalty"
+      ],
+      "a": 0,
+      "e": "The reviewer describes crediting time served but flags the lecturer’s claim for excess back pay as unsettled in this setting.",
+      "p": 254
+    },
+    {
+      "q": "Is private MECO generally subject to an audit of all of its accounts merely because it assists the government?",
+      "o": [
+        "Yes, all private corporate accounts must be audited",
+        "No; the reviewer says COA can audit the specified government fees collected on government’s behalf, not MECO’s accounts generally",
+        "No government fees may ever be audited",
+        "MECO is a constitutional commission"
+      ],
+      "a": 1,
+      "e": "The reviewer describes MECO as a sui generis private entity and limits the audit to specified government fees.",
+      "p": 256
+    },
+    {
+      "q": "Under the reviewer’s account of the 2023 Genuino reconsideration, are PAGCOR corporate revenues outside COA audit?",
+      "o": [
+        "Yes, permanently",
+        "No; all PAGCOR funds are auditable, and the 2021 limitation was reversed",
+        "Only the sales tax is auditable",
+        "Only private donations are auditable"
+      ],
+      "a": 1,
+      "e": "The source says the 2023 ruling covers all PAGCOR funds and was applied prospectively.",
+      "p": 257
+    }
+  ]
+]

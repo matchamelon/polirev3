@@ -1,0 +1,61 @@
+                                                                                               POLIREV Reviewer | Post-Midterm
+
+
+• Carpio-Morales itself was promulgated on 10 November 2015 and made the abandonment
+  prospective. Read from that date, the last re-election the doctrine could cover was the May 2013
+  election, and so offenses committed before it.
+• Crebello v. Office of the Ombudsman, G.R. 232325, 10 April 2019 (Bersamin, C.J.) (cited in class as
+   "Crebelio"). The reckoning point is NOT the promulgation but the FINALITY of Carpio-Morales:
+  12 APRIL 2016, when the Ombudsman's motion for reconsideration was denied with finality.
+   – In practice nothing changed. The next elections were held in May 2016, after the cut-off, so the
+    2013 re-election is still the last one covered.
+• Office of the Ombudsman v. Malapitan, G.R. 229811, 28 April 2021. As taught, the Court required
+  three factors, ALL occurring before 12 April 2016:
+1. the OFFENSE, committed before the re-election;
+2. the RE-ELECTION, which in practice means 2013 at the latest;
+3. the FILING of the complaint. A complaint filed on 13 April 2016 would no longer be covered.
+   – (The reported facts: the alleged PDAF misuse was in 2009, Malapitan was re-elected in 2010, and
+     the amended administrative complaint impleading him was filed in January 2016, before the cut-off.
+    The Court applied condonation.)
+• Gonzaga v. Garcia, Jr., G.R. 201914, 26 April 2023 (Gaerlan, J.), the latest. What controls is that the
+  RE-ELECTION occurred before 12 April 2016. The date the complaint was filed DOES NOT
+  MATTER.
+   – (The Court followed Madreo v. Bayron, G.R. 237330, 3 November 2020. Bataan Governor Enrique
+      Garcia, Jr., re-elected in 2007 after acts done in 2004 to 2006, was cleared; the doctrine did not
+     reach his appointive co-respondents.)
+
+MEMORIZE. THE CURRENT RULE. Condonation still applies where the offense was committed in a
+prior term and the official was RE-ELECTED BEFORE 12 APRIL 2016, regardless of when the
+complaint was filed.
+
+ Scenario                                     Condoned?
+
+ Offense before 2013; complaint filed before 2013; re-    Yes
+ elected in 2013
+
+ Offense before 2013; re-elected in 2013; complaint      Yes
+  filed after 2013 but before 12 April 2016
+
+ Offense before 2013; re-elected in 2013; complaint     No under Malapitan as taught; YES under Gonzaga
+  filed after 12 April 2016
+
+ Re-elected on or after 12 April 2016               No
+
+
+His point. In 2026, it hardly matters in practice, since the last re-election covered is that of 2013.
+
+
+
+
+ALSO DISCUSSED. Condonation: the dates, and the dispositive on Sec. 14
+
+• He also gave the dates this way. The main decision in Carpio-Morales was promulgated in November
+  2015 (10 November 2015). On that account, the doctrine still applied to cases pending before that
+   date, and the last re-election that could condone was the 2013 elections, covering offenses before
+  then.
+
+
+
+
+
+                                               81

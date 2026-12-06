@@ -1,0 +1,56 @@
+                                                                                                 POLIREV Reviewer | Post-Midterm
+
+
+  vote to Ramos A would give him two votes from one ballot, so it is not done. He thought the case was
+  Aquino v. COMELEC, but was unsure of the title.
+
+  NOTE. The case is Santos v. COMELEC (G.R. 235058, 4 September 2018): only one vote is credited. But
+  the crediting rule has since been ABANDONED: in Amutan v. COMELEC (G.R. 266331, 2025), the
+  Court held that in automated elections, votes for nuisance candidates are STRAY and are credited
+  to no one.
+
+
+
+
+  ALSO DISCUSSED. Nuisance candidates under Sec. 69
+
+  • OEC Sec. 69. The COMELEC, motu proprio or on a verified petition of an interested party, may
+     refuse to give due course to or cancel a certificate filed:
+     – to put the election process in MOCKERY or DISREPUTE;
+     – to cause CONFUSION among voters by the SIMILARITY OF NAMES; or
+     – under other circumstances clearly showing NO BONA FIDE INTENTION TO RUN,
+     – thus preventing a faithful determination of the true will of the electorate.
+  • THE BASIC RULE, as he taught it. A vote for a nuisance candidate is NOT a stray vote. It is
+   CREDITED to the bona fide candidate. His illustration: for mayor, Ramos A, Ramos B and Santos A
+     run; Ramos B is declared a nuisance after the ballots are printed, and some voters shade Ramos B.
+    Those votes go to Ramos A.
+  • Does it survive AUTOMATION? YES, on his account: Dela Cruz v. COMELEC (G.R. 192221, 13
+    November 2012, on the vice mayoralty of Bugasong, Antique) and Martinez (cited as "Martinez v.
+    COMELEC"; it is Martinez III v. HRET, G.R. 189034, 2010). The voter now only shades a circle, but
+    the confusing name is still on the ballot, so the tendency to confuse remains. (See the NOTE
+    above: Amutan has since abandoned this.)
+  • The limit: it applies only to SINGLE-SLOT offices such as mayor, not to MULTI-SLOT offices such
+    as councilor. This is the multi-seat case discussed above, which he cited as "Aquino v. COMELEC."
+  • MARQUEZ v. COMELEC, G.R. 244274, 3 September 2019.
+     – Facts. Norman Marquez, an independent senatorial aspirant for 2019, was declared a nuisance
+       because he was virtually unknown and had not shown the financial capacity to wage a
+       nationwide campaign.
+     – HELD. Grave abuse. Requiring proof of financial capacity imposes a PROPERTY
+      QUALIFICATION, already struck down in Maquera v. Borra (1965). Neither Sec. 69 nor the
+      COMELEC rules mention financial capacity, and campaign spending ceilings are not a financial
+       requirement for candidacy. The COMELEC may still remove candidates who lack a bona fide
+       intention to run, on the grounds Sec. 69 states.
+     – His contrast: the OLD practice declared the moneyless a nuisance. Continuing it would amount
+        to requiring a financial qualification.
+  • Marquez again (G.R. 258435, 2022, for the 2022 elections). Being UNKNOWN, or NOT
+   BELONGING TO A (MAJOR) POLITICAL PARTY, is not a ground to declare one a nuisance.
+
+
+
+The effects of disqualification, and who takes over
+
+
+
+
+
+                                                195
