@@ -1,0 +1,441 @@
+[
+  {
+    "q": "Can an executive order create a body competent to propose constitutional revisions?",
+    "a": "The reviewer’s midterm answer is no: revision must be proposed through the methods specified in Article XVII, not by an executive-created constituent commission.",
+    "ref": "Midterm review · p. 22",
+    "ids": [
+      "p22b5",
+      "p22b6"
+    ]
+  },
+  {
+    "q": "What period applies to the constitutional amendment or revision plebiscite?",
+    "a": "Under Article XVII, Section 4, the plebiscite is held not earlier than 60 days nor later than 90 days after approval of the proposal.",
+    "ref": "Constitution Art. XVII, Sec. 4 · pp. 22, 41",
+    "ids": [
+      "p22b7",
+      "p41b5"
+    ]
+  },
+  {
+    "q": "What qualification principle did the reviewer draw from Social Justice Society v. Dangerous Drugs Board?",
+    "a": "The reviewer says that a statutory drug-test requirement cannot add to the Constitution’s exclusive qualifications for the offices involved. Apply the case to the particular office and requirement.",
+    "ref": "SJS v. Dangerous Drugs Board · p. 22",
+    "ids": [
+      "p22b8"
+    ]
+  },
+  {
+    "q": "What two issues did the reviewer separate in the VFA tariff hypothetical?",
+    "a": "Whether the President had legal authority to alter duties or tariffs, and whether Senate concurrence prevents judicial review of validity. The reviewer says concurrence does not displace constitutional review.",
+    "ref": "Lecturer’s hypothetical · p. 22",
+    "ids": [
+      "p22b9",
+      "p22b13"
+    ]
+  },
+  {
+    "q": "What did the reviewer say about violation of a conditional pardon and provisional dismissal?",
+    "a": "It attributes to Espuelas v. Provincial Warden the rule that commission of the violation can support recommitment even when the criminal case was provisionally dismissed.",
+    "ref": "Espuelas; midterm review · p. 22",
+    "ids": [
+      "p22b16"
+    ]
+  },
+  {
+    "q": "Does presidential immunity necessarily bar an election protest against a sitting President?",
+    "a": "The reviewer answers no, citing Macalintal v. Presidential Electoral Tribunal; it also rejects impeachability as a reason to dismiss the election protest.",
+    "ref": "Macalintal v. PET · p. 22",
+    "ids": [
+      "p22b17"
+    ]
+  },
+  {
+    "q": "How did the reviewer frame party expulsion in the Lico midterm hypothetical?",
+    "a": "It treats the dispute as concerning a sitting party-list representative’s continuing qualification, not legislative discipline requiring the disciplinary two-thirds vote. The reviewer assigns the matter to the electoral tribunal.",
+    "ref": "Lico v. COMELEC; lecturer’s answer · p. 23",
+    "ids": [
+      "p23b1"
+    ]
+  },
+  {
+    "q": "How did the lecturer evaluate the SBMA chapel renovation and priest honoraria?",
+    "a": "For renovation and maintenance, the reviewer accepts either answer depending on the secular-purpose analysis; the lecturer leaned valid. It treats honoraria to priests as invalid outside the four constitutional institutional exceptions.",
+    "ref": "Chapel hypothetical; lecturer’s view · p. 23",
+    "ids": [
+      "p23b8"
+    ]
+  },
+  {
+    "q": "Which four institutional settings are expressly named in the sectarian-appropriation exception?",
+    "a": "The armed forces, penal institutions, government orphanages and leprosaria, for a priest, preacher, minister or dignitary assigned to those institutions.",
+    "ref": "Constitution Art. VI, Sec. 29(2) · p. 23",
+    "ids": [
+      "p23b8"
+    ]
+  },
+  {
+    "q": "What was the midterm answer on Congress independently fixing a one-year martial-law extension?",
+    "a": "The reviewer says an extension requires action at the President’s initiative, and distinguishes congressional review from the Supreme Court’s review. Read Fortun and Article VII, Section 18 in context.",
+    "ref": "Fortun; lecturer’s midterm answer · pp. 23, 41",
+    "ids": [
+      "p23b16",
+      "p23b18",
+      "p41b15"
+    ]
+  },
+  {
+    "q": "What Supreme Court Justice experience requirement corrects the lecturer’s “ten years”?",
+    "a": "Article VIII, Section 7(1) requires 15 years or more as a judge of a lower court or engaged in the practice of law in the Philippines.",
+    "ref": "Experience; document correction · pp. 23–24",
+    "ids": [
+      "p23b22",
+      "p24b1",
+      "p41b17"
+    ]
+  },
+  {
+    "q": "Why is the caption alone insufficient to decide whether a suit is against the State?",
+    "a": "A suit naming an official may still in substance be against the State if the relief requires a further affirmative State act. The reviewer uses appropriation as a practical illustration.",
+    "ref": "State-suit test · pp. 24–25",
+    "ids": [
+      "p24b11",
+      "p24b15"
+    ]
+  },
+  {
+    "q": "How did Garcia v. Chief of Staff and Ruiz v. Cabahug differ?",
+    "a": "In Garcia, satisfying damages needed a further appropriation, so the suit was against the State. In Ruiz, funds were already appropriated and available, so the reviewer treats it as a suit against the official.",
+    "ref": "Garcia; Ruiz · pp. 24–25",
+    "ids": [
+      "p24b18",
+      "p25b5",
+      "p25b9",
+      "p25b16"
+    ]
+  },
+  {
+    "q": "How does the reviewer compare incorporated and unincorporated agencies for immunity?",
+    "a": "For an incorporated agency, examine the charter for a sue-and-be-sued clause. For an unincorporated agency, the reviewer directs attention to its functions and any consent given by law.",
+    "ref": "Agency immunity · p. 26",
+    "ids": [
+      "p26b5",
+      "p26b15",
+      "p26b16",
+      "p26b17",
+      "p26b18"
+    ]
+  },
+  {
+    "q": "What caution does the reviewer give about its Bangko Sentral case citation?",
+    "a": "The title is reproduced as cited in class, inconsistently, and the reviewer explicitly says to verify the exact title before citing it. The lecturer thought the charter dispositive.",
+    "ref": "Case citation unresolved · p. 26",
+    "ids": [
+      "p26b6",
+      "p26b8",
+      "p26b12"
+    ]
+  },
+  {
+    "q": "In Mobil Philippines, why did the arrastre contract not alone remove the Bureau of Customs’ immunity?",
+    "a": "The reviewer applies the rule for an unincorporated agency whose primary function is governmental, even though arrastre service was characterized as proprietary.",
+    "ref": "Mobil Philippines; Bar flag · pp. 26–27",
+    "ids": [
+      "p27b2"
+    ]
+  },
+  {
+    "q": "What four paths to express or implied consent are listed?",
+    "a": "Express consent through general or special law; implied consent through a government complaint or an appropriate proprietary transaction. Each is subject to its own limits.",
+    "ref": "Forms of consent · pp. 27–29",
+    "ids": [
+      "p27b4"
+    ]
+  },
+  {
+    "q": "What was the lesson of NEA v. Morales on a judgment against the State?",
+    "a": "The reviewer says a trial court should not simply issue execution against the State; the money award is referred to COA under the applicable claims procedure.",
+    "ref": "NEA v. Morales · p. 27",
+    "ids": [
+      "p27b14"
+    ]
+  },
+  {
+    "q": "How does the reviewer distinguish COA primary jurisdiction from its review of an existing award?",
+    "a": "It discusses initial jurisdiction over liquidated and quantum meruit claims, versus limited review of a judicial or arbitral award for appropriations and proper disbursement—not an appeal on the merits.",
+    "ref": "Taisei Shimizu; V.C. Ponce · pp. 27–28",
+    "ids": [
+      "p27b17"
+    ]
+  },
+  {
+    "q": "Can litigation participation waive COA primary jurisdiction under Euro-Med, as summarized?",
+    "a": "The reviewer says no: subject-matter jurisdiction is not conferred by waiver or estoppel, notwithstanding the Province’s participation in the RTC proceedings.",
+    "ref": "Euro-Med · pp. 27–28",
+    "ids": [
+      "p27b20",
+      "p28b12",
+      "p28b18"
+    ]
+  },
+  {
+    "q": "What practical wrinkle did the reviewer identify in Re: Helen Macasaet?",
+    "a": "The reviewer describes a quantum meruit claim where the Court retained the matter because the records were already before it, while noting the general COA-primary-jurisdiction rule.",
+    "ref": "Macasaet; reviewer’s account · p. 28",
+    "ids": []
+  },
+  {
+    "q": "Can government counsel waive state immunity merely by announcing it in court?",
+    "a": "The reviewer says no: counsel’s unilateral manifestation does not itself supply the necessary lawful consent. It cites Republic v. Purisima.",
+    "ref": "Republic v. Purisima · p. 29",
+    "ids": []
+  },
+  {
+    "q": "What implied-consent consequence follows when the State files a complaint?",
+    "a": "The reviewer says the State opens itself to counterclaims in that litigation. The permissible scope of a particular counterclaim requires further legal analysis.",
+    "ref": "Implied consent by complaint · p. 29",
+    "ids": [
+      "p29b6"
+    ]
+  },
+  {
+    "q": "Why did the Subic wharf repair contract in United States v. Ruiz not imply consent?",
+    "a": "Its purpose was repair of a naval installation, treated as a sovereign governmental activity (jure imperii), rather than a proprietary commercial undertaking.",
+    "ref": "United States v. Ruiz · p. 29",
+    "ids": [
+      "p29b7",
+      "p29b12"
+    ]
+  },
+  {
+    "q": "What contrast did the reviewer draw from United States v. Guinto?",
+    "a": "It distinguishes military base repair and upkeep from commercial activity at a base recreation center. The character and purpose of the transaction matter.",
+    "ref": "United States v. Guinto · pp. 29–30",
+    "ids": [
+      "p29b15"
+    ]
+  },
+  {
+    "q": "How did Philippine Navy Golf Club v. Abaya differ from a just-compensation suit?",
+    "a": "The reviewer corrects the lecture: it was an accion reivindicatoria to recover possession, with rentals, not a claim for just compensation, although the Court relied on an anti-injustice principle.",
+    "ref": "Abaya; factual correction · p. 30",
+    "ids": [
+      "p30b10"
+    ]
+  },
+  {
+    "q": "What did Merritt illustrate about suability and liability?",
+    "a": "A special law allowed the suit, but the claim failed on liability: the ambulance driver was a regular employee rather than a special agent under the rule discussed.",
+    "ref": "Merritt · pp. 30–31",
+    "ids": [
+      "p30b14",
+      "p31b2",
+      "p31b4"
+    ]
+  },
+  {
+    "q": "How does Civil Code Article 2189 differ from the special-agent rule discussed in Merritt?",
+    "a": "Article 2189 separately addresses provincial, city and municipal liability for injuries or death from defective public works under their control or supervision; do not merge it with the special-agent rule.",
+    "ref": "Civil Code Arts. 2180, 2189 · p. 31",
+    "ids": []
+  },
+  {
+    "q": "Why does the reviewer distinguish consent to suit from enforcement of a judgment?",
+    "a": "A permission to litigate does not itself authorize immediate execution against public funds; claims and disbursement are subject to separate controls, including applicable COA processes.",
+    "ref": "Consent to execution · p. 31",
+    "ids": [
+      "p31b5",
+      "p31b12"
+    ]
+  },
+  {
+    "q": "What participatory mechanisms does the reviewer cite as democratic features?",
+    "a": "Initiative and referendum, involvement of civil-society and sectoral organizations, consultation, and private-sector representation on bodies such as the JBC and Monetary Board.",
+    "ref": "Democratic features · p. 32",
+    "ids": [
+      "p32b1",
+      "p32b5",
+      "p32b10"
+    ]
+  },
+  {
+    "q": "What petition thresholds does Article VI, Section 32 set out for the initiative system described?",
+    "a": "At least 10% of all registered voters, with every legislative district represented by at least 3% of its registered voters, subject to implementing law and applicable requirements.",
+    "ref": "Constitution Art. VI, Sec. 32 · p. 32",
+    "ids": [
+      "p32b11"
+    ]
+  },
+  {
+    "q": "What two words does the reviewer use for the republican features of government?",
+    "a": "Representation through chosen officials and renovation through periodic elections that allow citizens to replace them.",
+    "ref": "Republicanism · pp. 32–33",
+    "ids": [
+      "p32b15",
+      "p32b16",
+      "p33b1"
+    ]
+  },
+  {
+    "q": "Why can the President win without a majority while 15 of 24 senators cannot concur in a treaty?",
+    "a": "The Constitution uses a plurality for the presidential election but requires treaty concurrence by two-thirds of all senators: 16 if there are 24.",
+    "ref": "Majority and supermajority · p. 33",
+    "ids": []
+  },
+  {
+    "q": "What did Villavicencio v. Lukban illustrate about a government of laws?",
+    "a": "Even a well-intentioned mayor lacked legal authority to forcibly send women out of Manila; habeas corpus was granted.",
+    "ref": "Villavicencio v. Lukban · p. 33",
+    "ids": [
+      "p33b8"
+    ]
+  },
+  {
+    "q": "Do only courts interpret the Constitution and laws?",
+    "a": "No. Executive and legislative actors interpret them in performing their functions. In a proper case, the Supreme Court’s interpretation is final and binding.",
+    "ref": "Separation of powers · p. 33",
+    "ids": [
+      "p33b13",
+      "p33b14"
+    ]
+  },
+  {
+    "q": "What does judicial nullification of an act of another branch assert?",
+    "a": "The supremacy of the Constitution, not superiority of the Court over a coequal branch.",
+    "ref": "Judicial review · p. 34",
+    "ids": [
+      "p34b1"
+    ]
+  },
+  {
+    "q": "How does the reviewer distinguish judicial review of discretion from a mere disagreement?",
+    "a": "It says a court does not invalidate action merely because another outcome seems preferable; the relevant constitutional standard is grave abuse of discretion, not ordinary disagreement.",
+    "ref": "Judicial review · p. 34",
+    "ids": []
+  },
+  {
+    "q": "How does the budget process illustrate cooperation and checks?",
+    "a": "The President proposes, the House originates and scrutinizes, the Senate independently acts, the bill is presented to the President, and Congress may override a veto. A proper constitutional challenge may then be judicially reviewed.",
+    "ref": "Budget sequence · pp. 34–35",
+    "ids": [
+      "p34b15",
+      "p34b17",
+      "p35b2",
+      "p35b3",
+      "p35b4",
+      "p35b5",
+      "p35b6",
+      "p35b7",
+      "p35b8"
+    ]
+  },
+  {
+    "q": "Which bills must originate in the House under Article VI, Section 24?",
+    "a": "Appropriation, revenue or tariff bills; bills increasing the public debt; bills of local application; and private bills. The Senate may propose or concur with amendments.",
+    "ref": "House origination · p. 35",
+    "ids": [
+      "p35b4",
+      "p35b12"
+    ]
+  },
+  {
+    "q": "May COMELEC deputize law-enforcement agencies for elections without presidential concurrence?",
+    "a": "Article IX-C, Section 2(4) requires the President’s concurrence for the specified deputization.",
+    "ref": "COMELEC deputization · p. 36",
+    "ids": []
+  },
+  {
+    "q": "What is the express-conferment test for locating a government power?",
+    "a": "A branch or body may exercise a power expressly given to it by the Constitution or applicable law. The reviewer lists both legislative and non-legislative examples.",
+    "ref": "Express conferment · pp. 36–37",
+    "ids": [
+      "p36b14"
+    ]
+  },
+  {
+    "q": "When can the Commission on Appointments function, according to the reviewer?",
+    "a": "The reviewer describes it as an adjunct of Congress that functions while Congress is in session, relevant to the discussion of ad interim appointments.",
+    "ref": "Guevara v. Inocentes; lecturer’s framing · p. 37",
+    "ids": [
+      "p37b8"
+    ]
+  },
+  {
+    "q": "What does the reviewer correct about the facts of Marcos v. Manglapus?",
+    "a": "The former President was alive when the main decision concerned his family’s requested return; he died while reconsideration was pending. The lecture had referred to return of his remains.",
+    "ref": "Manglapus; factual correction · p. 37",
+    "ids": [
+      "p37b11",
+      "p37b13"
+    ]
+  },
+  {
+    "q": "How does the reviewer contrast Marcos v. Manglapus and Laurel v. Garcia?",
+    "a": "It presents Manglapus as a residual-power decision and Laurel as requiring statutory or constitutional authority for the proposed Roppongi property sale, saying the latter approach has been followed.",
+    "ref": "Residual power; reviewer’s comparison · pp. 37–38",
+    "ids": [
+      "p37b15",
+      "p37b16",
+      "p37b17",
+      "p38b2"
+    ]
+  },
+  {
+    "q": "What does the take-care clause require, according to the reviewer?",
+    "a": "The President has a duty to ensure faithful execution of the laws. The lecturer argues that simply refusing to enforce a law can intrude upon legislative power.",
+    "ref": "Take-care clause; lecturer’s framing · p. 38",
+    "ids": [
+      "p38b4",
+      "p38b6",
+      "p38b7"
+    ]
+  },
+  {
+    "q": "What factual points did the reviewer correct in the discussion of Angara?",
+    "a": "The 1935 Constitution itself created the Electoral Commission; Angara challenged its rules after it accepted an opponent’s protest within the deadline it had set.",
+    "ref": "Angara; factual correction · p. 39",
+    "ids": [
+      "p39b2",
+      "p39b5"
+    ]
+  },
+  {
+    "q": "What is the necessary-implication holding illustrated by Angara?",
+    "a": "The power to decide election contests carries authority reasonably necessary to exercise it, including procedural rules. Read the governing constitutional or statutory text first.",
+    "ref": "Angara; necessary implication · p. 39",
+    "ids": [
+      "p39b1",
+      "p39b7"
+    ]
+  },
+  {
+    "q": "Why does presidential appointment of judges not imply their presidential removal?",
+    "a": "Specific constitutional provisions govern: the Supreme Court disciplines and may dismiss lower-court judges; Supreme Court Justices are impeachable. Specific rules control over a general implication.",
+    "ref": "Constitution Art. VIII; appointment/removal · pp. 39–40",
+    "ids": [
+      "p39b14",
+      "p39b17",
+      "p40b2"
+    ]
+  },
+  {
+    "q": "What correction does the reviewer make to the lecturer’s Divinagracia facts?",
+    "a": "A private complainant had asked the NTC to cancel the station’s permits; the reported decision held the NTC lacked that cancellation power. The reviewer says the lecture’s facts differed.",
+    "ref": "Divinagracia; factual correction · p. 40",
+    "ids": [
+      "p40b3",
+      "p40b5",
+      "p40b6",
+      "p40b12",
+      "p42b18"
+    ]
+  },
+  {
+    "q": "What was the reviewer’s midterm answer on the teacher-abuse hypothetical?",
+    "a": "The reviewer characterizes the conduct as immoral and says the NLRC has jurisdiction in the hypothetical because an employment relationship exists. This is the lecturer’s exam answer, not a substitute for analyzing a specific claim and forum.",
+    "ref": "Midterm hypothetical; lecturer’s answer · p. 23",
+    "ids": [
+      "p23b15"
+    ]
+  }
+]

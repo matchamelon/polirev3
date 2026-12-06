@@ -1,0 +1,27 @@
+{
+  "candidates": 1624,
+  "pages": 257,
+  "by_part": {
+    "0": 119,
+    "1": 93,
+    "2": 121,
+    "3": 145,
+    "4": 125,
+    "5": 158,
+    "6": 162,
+    "7": 143,
+    "8": 145,
+    "9": 220,
+    "10": 193
+  },
+  "categories": {
+    "Case": 165,
+    "Exam flag": 40,
+    "Memorize": 378,
+    "Note / opinion": 162,
+    "Numbered item": 328,
+    "Deadline / period": 458,
+    "Exception": 189,
+    "Rule / holding": 140
+  }
+}

@@ -1,0 +1,676 @@
+[
+  {
+    "q": "What two conditions must concur for the three-term disqualification of an elective local official?",
+    "a": "The official must have been elected to the same local post for three consecutive terms and have fully served those three terms, subject to the jurisprudence on interruptions and exceptions.",
+    "ref": "Abundo; local term limits · p. 134",
+    "ids": [
+      "p134b5",
+      "p134b6",
+      "p135b11"
+    ],
+    "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55441"
+  },
+  {
+    "q": "What is the effect of voluntary renunciation on a local official’s term count?",
+    "a": "Voluntary renunciation of office for any length of time is not an interruption of continuity of service for the full term for which the official was elected.",
+    "ref": "Article X, Section 8 · p. 134",
+    "ids": [
+      "p134b8"
+    ]
+  },
+  {
+    "q": "Does every involuntary absence reset the term count?",
+    "a": "No. Ask whether there was an effective interruption, not just a failure to perform duties: preventive suspension leaves title intact. Analyze the cause, timing, office and full-service requirements.",
+    "ref": "Aldovino; Tallado · pp. 134–139",
+    "ids": [
+      "p134b7",
+      "p139b5"
+    ]
+  },
+  {
+    "q": "What is the presidential reelection rule and what further position does the lecturer take?",
+    "a": "The Constitution says the President is not eligible for any reelection. The lecturer goes further and submits that once a person has been President, they can never be President again; label that broader reading as his view.",
+    "ref": "Article VII, Section 4; lecturer’s submission · p. 134",
+    "ids": [
+      "p134b10"
+    ]
+  },
+  {
+    "q": "When is a person who succeeds as President barred from election to that office?",
+    "a": "When the person has succeeded as President and served as such for more than four years. The text says “more than,” not “four years or more.”",
+    "ref": "Article VII, Section 4; Bar flag · p. 134",
+    "ids": [
+      "p134b11",
+      "p134b12",
+      "p155b5"
+    ]
+  },
+  {
+    "q": "What term limit applies to the Vice-President?",
+    "a": "No more than two successive terms; a later return after a sufficient break may be possible. Voluntary renunciation does not interrupt the full term for which elected.",
+    "ref": "Vice-President · p. 135",
+    "ids": [
+      "p135b1"
+    ]
+  },
+  {
+    "q": "What correction did the reviewer make to the Vice-President timeline?",
+    "a": "For consecutive terms starting 2018 and 2024 after a break, the next immediate election barred in the example is 2030, not 2036. The lecturer miscounted the second cycle.",
+    "ref": "Vice-President; timeline correction · p. 135",
+    "ids": [
+      "p135b2",
+      "p135b3"
+    ]
+  },
+  {
+    "q": "How many consecutive terms may a senator serve?",
+    "a": "No more than two consecutive terms. A break may allow another run subject to applicable constitutional rules; the reviewer cautions that the Enrile example was historically inaccurate.",
+    "ref": "Senator; example correction · p. 135",
+    "ids": [
+      "p135b4",
+      "p135b5",
+      "p135b6"
+    ]
+  },
+  {
+    "q": "Whose three-term limit applies in party-list elections?",
+    "a": "The three-consecutive-term limit applies to House members, including party-list representatives, not to the party-list organization itself.",
+    "ref": "House representatives · p. 135",
+    "ids": [
+      "p135b7",
+      "p135b9",
+      "p155b9"
+    ]
+  },
+  {
+    "q": "What did Montebon say about succession by operation of law?",
+    "a": "A councilor succeeded to the vice mayoralty by operation of law; the involuntary loss of the prior office interrupted continuity. The reviewer’s third-term vice-mayor example is a hypothetical, not the actual facts.",
+    "ref": "Montebon; fact correction · pp. 135–136",
+    "ids": [
+      "p135b16",
+      "p136b3",
+      "p136b4"
+    ]
+  },
+  {
+    "q": "How can ouster through an election protest affect the term count?",
+    "a": "Actual ouster before the end of a term is an involuntary loss of office and may interrupt continuity even if the period is short. A decision after the full term ended is different.",
+    "ref": "Election protest · p. 136",
+    "ids": [
+      "p136b5",
+      "p136b6",
+      "p155b13"
+    ],
+    "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55441"
+  },
+  {
+    "q": "Why was Abundo’s election-protest term not counted as a full term?",
+    "a": "Although declared winner of the 2004 election, he assumed office only on May 9, 2006, while his opponent had actually served the earlier part. He did not fully serve that term.",
+    "ref": "Abundo · p. 136",
+    "ids": [
+      "p136b7"
+    ],
+    "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/55441"
+  },
+  {
+    "q": "What timing restrictions does the reviewer give for local recall?",
+    "a": "LGC Section 74 bars recall within one year from assumption of office and within one year immediately preceding the relevant regular local election. The reviewer calls this the second-year window for an ordinary three-year term; apply the specific dates and governing law.",
+    "ref": "Recall; citation correction · p. 136",
+    "ids": [
+      "p136b9",
+      "p136b10",
+      "p136b12",
+      "p155b15"
+    ]
+  },
+  {
+    "q": "Who is automatically a candidate in a local recall election?",
+    "a": "The official sought to be recalled is automatically considered a candidate under LGC Section 71.",
+    "ref": "Recall candidacy · p. 136",
+    "ids": []
+  },
+  {
+    "q": "Can a local official who completed three terms run in a later recall election?",
+    "a": "Socrates allowed a three-termer to run in a recall after an intervening break; the circumstances and timing matter. The reviewer identifies Socrates, not Mendoza v. De Leon, for this issue.",
+    "ref": "Socrates; case correction · pp. 136–137",
+    "ids": [
+      "p136b13",
+      "p136b14",
+      "p137b2",
+      "p155b16"
+    ]
+  },
+  {
+    "q": "How does a recall winner’s partial service affect the three-term count?",
+    "a": "Adormeo treats service only of an unexpired recall term as not a full elected term. If the incumbent defeats recall and serves the full term, that term counts. Apply the facts and applicable jurisprudence.",
+    "ref": "Adormeo; recall · pp. 136–137",
+    "ids": []
+  },
+  {
+    "q": "Does municipal conversion to a city necessarily reset a mayor’s term limit?",
+    "a": "No. In Latasa, the same locality, territory and electorate continued despite the change in municipal character; conversion did not permit an immediate fourth term.",
+    "ref": "Latasa; Bar flag · p. 137",
+    "ids": [
+      "p137b4",
+      "p137b5"
+    ]
+  },
+  {
+    "q": "Why did reapportionment not reset the board member’s term count in Naval?",
+    "a": "The new district was substantially the same as the old one. The reviewer corrects the lecture’s geography and history: it involved Camarines Sur, eight of ten municipalities and over 90% of the population.",
+    "ref": "Naval; fact correction · p. 137",
+    "ids": [
+      "p137b8",
+      "p137b11"
+    ]
+  },
+  {
+    "q": "How does the reviewer distinguish review of Ombudsman criminal and administrative actions?",
+    "a": "For a criminal probable-cause determination, Rule 65 certiorari to the Supreme Court is the cited route; appealable final administrative disciplinary decisions generally go under Rule 43 to the Court of Appeals. Interlocutory orders and exceptions require separate analysis.",
+    "ref": "Ombudsman review · pp. 137–138",
+    "ids": [
+      "p137b14",
+      "p138b1"
+    ],
+    "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/67765"
+  },
+  {
+    "q": "What execution and appeal cautions apply to Ombudsman administrative decisions?",
+    "a": "The reviewer describes them as immediately executory pending appeal, distinguishing appealable serious penalties and lesser penalties labeled final. Verify the operative rules, current law, judicial relief and facts; finality does not foreclose all possible extraordinary review.",
+    "ref": "Ombudsman administrative decisions · p. 138",
+    "ids": [
+      "p138b3"
+    ]
+  },
+  {
+    "q": "What preventive-suspension periods does the reviewer compare?",
+    "a": "For its examples: LGC 60 days, civil-service rules 90 days, and Ombudsman up to six months. Different statutes, proceedings, exclusions and current amendments can affect the result.",
+    "ref": "Preventive suspension · p. 138",
+    "ids": [
+      "p138b4",
+      "p138b7",
+      "p138b8",
+      "p138b9",
+      "p138b10",
+      "p138b11",
+      "p155b26"
+    ]
+  },
+  {
+    "q": "Does preventive suspension interrupt the three-term count?",
+    "a": "Not under Aldovino: the official retains title and is temporarily barred from exercising functions. Involuntary inability to work alone is not an effective interruption.",
+    "ref": "Aldovino · p. 138",
+    "ids": [
+      "p138b12"
+    ]
+  },
+  {
+    "q": "Does suspension as an administrative penalty necessarily interrupt the term count?",
+    "a": "The reviewer says no where the official retains title and is only barred from exercising functions, contrasting an executed dismissal.",
+    "ref": "Penalty suspension · p. 138",
+    "ids": [
+      "p138b13"
+    ]
+  },
+  {
+    "q": "What made Tallado’s dismissal an effective term interruption?",
+    "a": "The Ombudsman’s dismissal orders were executed and he lost title; the vice governor assumed office. The CA later reduced the penalties to suspensions, not exoneration as the lecturer said.",
+    "ref": "Tallado; fact correction · pp. 138–139",
+    "ids": [
+      "p138b14",
+      "p139b4"
+    ],
+    "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/65755"
+  },
+  {
+    "q": "How did the lecturer criticize Tallado?",
+    "a": "He worried an executed dismissal followed by appellate relief might be manipulated to refresh the count. This is his criticism, not the Court’s holding.",
+    "ref": "Tallado; lecturer’s opinion · p. 139",
+    "ids": []
+  },
+  {
+    "q": "Does the lecturer regard a switch from district to party-list as resetting the House term limit?",
+    "a": "No: he considers the limit to apply to House membership regardless of route. The reviewer says he identified no case deciding the scenario, so treat this as his view rather than an established holding.",
+    "ref": "House switch; lecturer’s view · p. 139",
+    "ids": [
+      "p139b8"
+    ]
+  },
+  {
+    "q": "Can a deceased candidate serve another term merely because death was involuntary?",
+    "a": "No. The reviewer records a classroom “interruption” trap but its praised answer should not be used as an actionable eligibility rule: death ends the person’s ability to serve. Separate an interruption analysis from actual candidacy and succession law.",
+    "ref": "Death hypothetical; critical caution · p. 139",
+    "ids": [
+      "p139b12"
+    ]
+  },
+  {
+    "q": "What principal function of administrative bodies does the lecturer emphasize?",
+    "a": "Enforcing the law. He uses “expediency” for the practical need for proper and speedy governance, while noting not every agency has both quasi-legislative and quasi-judicial powers.",
+    "ref": "Administrative law · p. 140",
+    "ids": [
+      "p140b1"
+    ]
+  },
+  {
+    "q": "What did Cariño v. CHR distinguish?",
+    "a": "The CHR may investigate human-rights violations but cannot adjudicate the administrative liability of the teachers in the dispute. Investigation to discover facts is not adjudication.",
+    "ref": "Cariño · p. 140",
+    "ids": [
+      "p140b9"
+    ]
+  },
+  {
+    "q": "Why did Simon v. CHR invalidate the cease-and-desist order?",
+    "a": "The CHR lacked adjudicatory jurisdiction to support the injunctive order. The reviewer corrects the lecturer’s occupants: they were vendors whose stalls were targeted.",
+    "ref": "Simon; fact correction · p. 140",
+    "ids": [
+      "p140b12",
+      "p140b15"
+    ]
+  },
+  {
+    "q": "What rule-making and contempt powers does Article XIII, Section 18(2) give the CHR?",
+    "a": "It may adopt operational guidelines and rules of procedure and cite for contempt for violations in accordance with the Rules of Court. The reviewer distinguishes these powers from general adjudication and public legislative rule-making.",
+    "ref": "CHR · p. 141",
+    "ids": [
+      "p141b2"
+    ]
+  },
+  {
+    "q": "When could COMELEC use contempt in Guevara, compared with Bedol?",
+    "a": "Guevara rejected contempt for criticism of a purely administrative procurement matter. Bedol upheld contempt in a fraud investigation the Court regarded as quasi-judicial; apply the specific activity and authority.",
+    "ref": "Guevara; Bedol · p. 141",
+    "ids": [
+      "p141b5",
+      "p141b9"
+    ]
+  },
+  {
+    "q": "What are the reviewer’s four requisites of a valid administrative rule?",
+    "a": "Authorized by law or Constitution; within the scope of authority; promulgated in the required manner; and reasonable.",
+    "ref": "Administrative rules · pp. 141–142",
+    "ids": [
+      "p141b14",
+      "p141b15",
+      "p142b1",
+      "p142b2",
+      "p142b3",
+      "p155b34"
+    ]
+  },
+  {
+    "q": "What sources does the lecturer identify for presidential issuances?",
+    "a": "He associates executive orders with delegated or other lawful authority, and administrative and memorandum orders with presidential control. An issuance’s substance and actual legal basis matter; the label alone does not decide its source.",
+    "ref": "Ordinance power; lecturer’s framework · p. 142",
+    "ids": [
+      "p142b5",
+      "p142b6"
+    ]
+  },
+  {
+    "q": "What is the usual qualified-political-agency principle?",
+    "a": "An executive secretary’s acts in the regular course are presumptively those of the President unless disapproved, subject to law and acts requiring personal presidential action.",
+    "ref": "Villena · p. 142",
+    "ids": [
+      "p142b14"
+    ]
+  },
+  {
+    "q": "What is qualified political agency “in reverse” in Araneta v. Gatmaitan?",
+    "a": "The Court upheld the President’s action when a statute authorized a subordinate secretary to make rules, reasoning from presidential control over that subordinate.",
+    "ref": "Araneta v. Gatmaitan · p. 142",
+    "ids": [
+      "p142b9",
+      "p142b13",
+      "p142b15"
+    ]
+  },
+  {
+    "q": "Why did qualified political agency not justify TIDCORP directors’ action in Manalang-Demigillo?",
+    "a": "The Cabinet secretaries sat as ex officio directors by law, not as presidential designees acting as alter egos. The reorganization was nevertheless upheld under the board’s own charter power.",
+    "ref": "Manalang-Demigillo; Bar flag · pp. 142–143",
+    "ids": [
+      "p142b16",
+      "p142b18",
+      "p143b2",
+      "p143b3",
+      "p143b5"
+    ]
+  },
+  {
+    "q": "What did the reviewer correct about the NPC board approval case?",
+    "a": "The Budget Secretary’s vote as statutory ex officio director did not supply the separate presidential approval required. The missing approval was the President’s, not the Budget Secretary’s own.",
+    "ref": "NPC Board v. COA; correction · p. 143",
+    "ids": []
+  },
+  {
+    "q": "What did TIDCORP v. CSC say about an agency rule conflicting with a statutory exemption?",
+    "a": "The Court upheld the applicable statutory charter exemption over inconsistent CSC classification rules. Administrative regulations cannot amend a valid governing statute.",
+    "ref": "TIDCORP v. CSC · pp. 143–144",
+    "ids": [
+      "p143b15",
+      "p144b2"
+    ]
+  },
+  {
+    "q": "How does Fermin distinguish Section 68 from Section 78 petitions?",
+    "a": "Section 68 concerns statutory disqualification grounds; a Section 78 petition targets a false material representation in a certificate of candidacy. In Fermin the disputed qualification concerned residence, not merely voter registration.",
+    "ref": "Fermin; correction · p. 144",
+    "ids": [
+      "p144b6",
+      "p144b7",
+      "p144b9",
+      "p144b10"
+    ],
+    "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/48279"
+  },
+  {
+    "q": "What deadline conflict does the reviewer’s Fermin discussion require you to flag?",
+    "a": "Fermin rejected an older five-day-only rule in favor of Section 78’s 25 days from filing. Later decisions, including Munder and Hayudini, recited a five-day-from-deadline rule alongside the 25-day limit. The reviewer treats the five-day cutoff as invalid; do not assume the conflict is resolved. Check governing current rules and controlling precedent.",
+    "ref": "Fermin deadline; later-case conflict · pp. 144–145, 156",
+    "ids": [
+      "p144b11",
+      "p144b12",
+      "p145b1",
+      "p145b2",
+      "p156b5"
+    ],
+    "primary": "https://lawphil.net/judjuris/juri2011/oct2011/gr_194076_2011.html"
+  },
+  {
+    "q": "What grounds for substitution of a party-list nominee did Lokin consider?",
+    "a": "Death, incapacity, or the nominee’s own withdrawal, under the statutory provision discussed. The Court rejected a rule adding withdrawal by the party. Check current law and election-specific rules.",
+    "ref": "Lokin · p. 145",
+    "ids": [
+      "p145b6",
+      "p145b7",
+      "p145b8",
+      "p145b9",
+      "p145b11"
+    ]
+  },
+  {
+    "q": "How do legislative and interpretative administrative rules differ for publication?",
+    "a": "Legislative rules implementing law and affecting the public generally require publication. Genuine interpretative and internal rules generally need not be published; classification depends on substance and applicable law.",
+    "ref": "Rule publication · p. 145",
+    "ids": [
+      "p145b13"
+    ]
+  },
+  {
+    "q": "What three requirements does the reviewer list for a rule with a penal sanction?",
+    "a": "The authorizing law must make violation of the rule punishable, prescribe the penalty, and the rule must satisfy required publication and filing. Check the particular statute, rule and applicable exceptions.",
+    "ref": "Penal administrative rules · p. 145",
+    "ids": [
+      "p145b18",
+      "p145b19",
+      "p145b21"
+    ]
+  },
+  {
+    "q": "Must every administrative issuance be filed with ONAR?",
+    "a": "No. Filing requirements apply to covered rules and agencies; interpretative and purely internal rules can be excepted. The reviewer’s broad statement that even a published rule is unenforceable without registration must not be universalized.",
+    "ref": "ONAR; qualification · p. 146",
+    "ids": [
+      "p146b14",
+      "p146b15"
+    ],
+    "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/62008"
+  },
+  {
+    "q": "What was the lecturer’s Uber illustration about regulatory penalties?",
+    "a": "His point was that an agency cannot invent a penalty without legal authority; he describes an LTFRB fine as an illustration. This is his characterization, not an independently verified finding about the dispute.",
+    "ref": "Uber example; lecturer’s account · p. 146",
+    "ids": [
+      "p146b1"
+    ]
+  },
+  {
+    "q": "Why did Villanueva v. JBC uphold the five-year experience criterion?",
+    "a": "The Court treated it as a uniform criterion for assessing competence, not an additional statutory qualification. The JBC was not covered by ONAR filing rules, but the Court directed publication of its rules.",
+    "ref": "Villanueva v. JBC · p. 146",
+    "ids": [
+      "p146b4",
+      "p146b6",
+      "p146b10",
+      "p146b12",
+      "p146b13",
+      "p156b9"
+    ]
+  },
+  {
+    "q": "What constitutional minimum qualifications are stated for lower-court judges?",
+    "a": "Article VIII, Section 7(2) requires Philippine citizenship and membership in the Philippine Bar, while Congress prescribes qualifications. Section 7(3) requires proven competence, integrity, probity and independence for judiciary members.",
+    "ref": "Judges; citation correction · pp. 146–147",
+    "ids": [
+      "p146b7",
+      "p146b18",
+      "p147b1"
+    ]
+  },
+  {
+    "q": "How does the reviewer test an administrative rule’s reasonableness?",
+    "a": "Consider public interest, a reasonably necessary means, whether it is unduly oppressive, and equal protection. Valid classification must rest on substantial distinctions germane to the purpose and apply equally within the class.",
+    "ref": "Reasonableness · p. 147",
+    "ids": [
+      "p147b3"
+    ]
+  },
+  {
+    "q": "What did the reviewer correct about SEC v. GMA Network?",
+    "a": "The case involved a fee for extending the corporate term, not an increase in authorized capital stock. The SEC circular failed for lack of publication and ONAR filing; the decision did not rest on reasonableness.",
+    "ref": "SEC v. GMA; correction · p. 147",
+    "ids": [
+      "p147b18"
+    ]
+  },
+  {
+    "q": "What are the two essentials of a valid administrative adjudication in the reviewer?",
+    "a": "Jurisdiction conferred by law and due process, including notice and a meaningful opportunity to be heard. A full trial-type hearing is not always necessary.",
+    "ref": "Quasi-judicial power · pp. 147–148",
+    "ids": [
+      "p147b19",
+      "p147b20"
+    ]
+  },
+  {
+    "q": "How does administrative due process differ from a full courtroom trial?",
+    "a": "Notice and meaningful opportunity to be heard remain essential; depending on the proceeding, written submissions can suffice. Ang Tibay requires decision based on evidence and disclosure of reasons.",
+    "ref": "Ang Tibay · p. 148",
+    "ids": []
+  },
+  {
+    "q": "Is a preliminary investigation the same as quasi-judicial adjudication?",
+    "a": "No. It determines whether there is basis for a criminal charge, not guilt or final civil liability. The right to preliminary investigation is statutory where provided; a denial of a granted right may implicate due process.",
+    "ref": "Santos v. Go; Estrada · p. 148",
+    "ids": []
+  },
+  {
+    "q": "Do the Ang Tibay adjudication rights automatically apply to a criminal preliminary investigation?",
+    "a": "Estrada v. Ombudsman held they do not apply as such to a criminal preliminary investigation, which is not administrative adjudication. The applicable investigation rules and due-process rights still matter.",
+    "ref": "Estrada · p. 148",
+    "ids": []
+  },
+  {
+    "q": "Where does the Constitution guarantee speedy disposition of cases?",
+    "a": "Article III, Section 16 guarantees the right before judicial, quasi-judicial, and administrative bodies; applicability and remedy turn on the circumstances.",
+    "ref": "Speedy disposition · p. 148",
+    "ids": [
+      "p148b18"
+    ]
+  },
+  {
+    "q": "What rule-making sources does the reviewer list for the constitutional commissions?",
+    "a": "CSC: Article IX-B, Section 3; COMELEC: Article IX-C, Section 2(1); COA: Article IX-D, Section 2(2), an express grant for audit and accounting rules. The reviewer corrects the COA citation to IX-D.",
+    "ref": "Commission rule-making; correction · p. 149",
+    "ids": [
+      "p149b2",
+      "p149b3",
+      "p149b4",
+      "p149b5",
+      "p149b10",
+      "p149b11"
+    ]
+  },
+  {
+    "q": "What did the 2023 Genuino resolution hold about COA audit of PAGCOR funds?",
+    "a": "It reversed the 2021 decision and held PAGCOR and its funds, regardless of source, subject to COA’s constitutional audit jurisdiction.",
+    "ref": "Genuino v. COA · p. 149",
+    "ids": [
+      "p149b13",
+      "p149b15",
+      "p149b16"
+    ],
+    "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/68955"
+  },
+  {
+    "q": "What limit does Article IX-A, Section 6 place on commission procedural rules?",
+    "a": "The commissions en banc may promulgate rules on pleadings and practice, but those rules must not diminish, increase or modify substantive rights.",
+    "ref": "Commission procedure · p. 150",
+    "ids": [
+      "p150b1",
+      "p150b2",
+      "p150b3",
+      "p150b4"
+    ]
+  },
+  {
+    "q": "Does the reviewer resolve whether Supreme Court disapproval power extends to all constitutional commission procedural rules?",
+    "a": "No. It poses the issue and records the lecturer’s exam strategy to favor the Supreme Court. That strategy is not itself a definitive holding on every rule.",
+    "ref": "Lecturer’s open question · p. 150",
+    "ids": [
+      "p150b5",
+      "p156b15"
+    ]
+  },
+  {
+    "q": "Who has administrative disciplinary authority over judges and lower-court personnel?",
+    "a": "The Supreme Court has constitutional administrative supervision over courts and their personnel. Distinguish disciplinary jurisdiction from criminal jurisdiction and consider the particular role and cases.",
+    "ref": "Court personnel · p. 150",
+    "ids": [
+      "p150b8"
+    ]
+  },
+  {
+    "q": "Does the Supreme Court’s administrative supervision prevent a criminal case against a judge in the proper court?",
+    "a": "No. Garcia v. Miro distinguishes administrative discipline from ordinary criminal proceedings. The correct criminal forum depends on the offense and jurisdictional statutes.",
+    "ref": "Garcia v. Miro · p. 150",
+    "ids": [
+      "p150b9",
+      "p150b10",
+      "p150b11"
+    ]
+  },
+  {
+    "q": "What referral rule does the reviewer associate with complaints against judges?",
+    "a": "Maceda and Caoibes require appropriate referral to the Supreme Court for the administrative aspect; the criminal aspect may proceed consistently with applicable jurisdiction and referral requirements. Orap concerned criminal investigation and prosecution.",
+    "ref": "Maceda; Caoibes; Orap correction · pp. 150–151",
+    "ids": [
+      "p150b13",
+      "p151b2",
+      "p151b3"
+    ]
+  },
+  {
+    "q": "What distinction did the reviewer correct in Andal and Ampong?",
+    "a": "The reviewer says the filing-time status of judicial personnel matters, but the outcomes differed: Andal objected early and the CSC ruling fell; Ampong participated and was held estopped, so her dismissal stood.",
+    "ref": "Andal; Ampong; correction · p. 151",
+    "ids": [
+      "p151b4",
+      "p151b8",
+      "p151b9"
+    ]
+  },
+  {
+    "q": "Why did the Supreme Court decline administrative jurisdiction in Mamiscal?",
+    "a": "The challenged act of the Shari’a clerk concerned a separate statutory role as civil registrar, not the performance of court-clerk functions; the Court referred the complaint to the relevant authorities.",
+    "ref": "Mamiscal · p. 151",
+    "ids": [
+      "p151b10",
+      "p151b11"
+    ]
+  },
+  {
+    "q": "What does Article IX-A, Section 7 say about decisions and review?",
+    "a": "Each commission decides by a majority of all members within 60 days of submission. Unless otherwise provided by Constitution or law, its decision may be brought to the Supreme Court on certiorari within 30 days of receipt.",
+    "ref": "Article IX-A, Section 7 · pp. 151–152",
+    "ids": [
+      "p151b15",
+      "p152b1",
+      "p152b2"
+    ]
+  },
+  {
+    "q": "What standard of review does Aratuc associate with certiorari of commission action?",
+    "a": "Grave abuse of discretion amounting to lack or excess of jurisdiction, not ordinary appellate review of the merits. Identify the reviewable action and the correct current procedure.",
+    "ref": "Aratuc · p. 152",
+    "ids": [
+      "p152b3",
+      "p152b4"
+    ]
+  },
+  {
+    "q": "How does the reviewer compare review of CSC, COMELEC and COA decisions?",
+    "a": "Generally CSC adjudications: Rule 43 to the CA, then appropriate Rule 45 review; COMELEC en banc and COA: Rule 64 in relation to Rule 65 at the Supreme Court, generally 30 days. Check the specific order, exceptions and timing rules.",
+    "ref": "Commission review · p. 152",
+    "ids": [
+      "p152b5",
+      "p152b9",
+      "p156b25"
+    ]
+  },
+  {
+    "q": "What is prior resort or primary jurisdiction in the reviewer’s administrative-law discussion?",
+    "a": "Where an issue within a court’s cognizance requires an agency’s specialized competence, the court generally defers initial resolution to the agency. The reviewer distinguishes “prior resort” from “primary jurisdiction” but calls them interrelated.",
+    "ref": "Prior resort; primary jurisdiction · pp. 152–153",
+    "ids": [
+      "p152b12",
+      "p153b1"
+    ]
+  },
+  {
+    "q": "What is the first-to-acquire rule for concurrent administrative jurisdiction?",
+    "a": "As the reviewer states, where administrative bodies share jurisdiction, the body first acquiring it retains it to the exclusion of the others until final adjudication, subject to applicable statutes and case-specific exceptions.",
+    "ref": "Concurrent jurisdiction · p. 153",
+    "ids": [
+      "p153b3",
+      "p153b6"
+    ]
+  },
+  {
+    "q": "What did Euro-Med say about COA primary jurisdiction over the claim?",
+    "a": "The Court required resort to COA despite a late objection; the reviewer says the doctrine could not be waived or defeated by estoppel in that case. The claim concerned IV fluids, not hospital equipment.",
+    "ref": "Euro-Med; factual correction · p. 153",
+    "ids": [
+      "p153b12"
+    ]
+  },
+  {
+    "q": "What is exhaustion of administrative remedies?",
+    "a": "Ordinarily pursue available administrative remedies before judicial intervention so the agency can correct errors and develop its expertise. It is distinct from primary jurisdiction and admits recognized exceptions.",
+    "ref": "Exhaustion · pp. 153–154",
+    "ids": [
+      "p153b16",
+      "p153b18"
+    ]
+  },
+  {
+    "q": "Must every administrative dispute go through an appeal to the President?",
+    "a": "No. The governing law, regulations, agency structure and qualified-political-agency doctrine matter. The reviewer cites Angeles and Moran on a presidential circular cutting off certain DOJ preliminary-investigation appeals.",
+    "ref": "Exhaustion; Angeles; Moran · p. 154",
+    "ids": [
+      "p154b1",
+      "p154b2",
+      "p154b3"
+    ]
+  },
+  {
+    "q": "What exceptions to exhaustion does the lecturer highlight?",
+    "a": "He mentions a small amount, lack of expedition, and absence of a plain, speedy and adequate remedy. These are contextual examples, not automatic exemptions from procedural requirements.",
+    "ref": "Exhaustion exceptions; lecturer’s list · p. 154",
+    "ids": [
+      "p154b4"
+    ]
+  }
+]

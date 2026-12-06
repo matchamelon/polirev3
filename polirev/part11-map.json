@@ -1,0 +1,615 @@
+[
+  {
+    "q": "What are the JBC’s ex officio members?",
+    "a": "The Chief Justice as chair, the Secretary of Justice, and a representative of Congress. The Clerk of the Supreme Court is ex officio secretary.",
+    "ref": "JBC composition · pp. 235–236",
+    "ids": [
+      "p235b5",
+      "p235b6",
+      "p235b8",
+      "p235b9",
+      "p235b10"
+    ]
+  },
+  {
+    "q": "Who are the four regular members of the JBC?",
+    "a": "A representative of the Integrated Bar, a professor of law, a retired Supreme Court member and a representative of the private sector.",
+    "ref": "JBC regular members · p. 235",
+    "ids": [
+      "p235b11"
+    ]
+  },
+  {
+    "q": "Who appoints regular JBC members and for how long?",
+    "a": "The President appoints them with Commission on Appointments consent for four-year terms. The first regular terms were staggered: four, three, two and one year, respectively.",
+    "ref": "JBC appointments · p. 235",
+    "ids": [
+      "p235b12",
+      "p235b13",
+      "p258b7"
+    ]
+  },
+  {
+    "q": "What is the JBC’s principal function and who funds it?",
+    "a": "Its principal function is recommending appointees to the Judiciary; it may perform other duties the Supreme Court assigns. The Court includes appropriations for the JBC in its annual budget.",
+    "ref": "JBC functions · p. 235",
+    "ids": []
+  },
+  {
+    "q": "Who disciplines the regular members of the JBC, according to the lecturer?",
+    "a": "He says the Supreme Court’s disciplinary power over judges and court personnel does not extend to regular JBC members, and submits that the Ombudsman has administrative jurisdiction over them. The Ombudsman answer is presented as his submission.",
+    "ref": "JBC discipline; lecturer’s submission · p. 236",
+    "ids": [
+      "p236b3"
+    ]
+  },
+  {
+    "q": "Are regular JBC members among the officers listed as impeachable in Article XI, Section 2?",
+    "a": "No. The constitutional list names the President, Vice-President, Supreme Court members, members of constitutional commissions and the Ombudsman; other officers are removed as provided by law.",
+    "ref": "Impeachment list · p. 236",
+    "ids": [
+      "p236b7"
+    ]
+  },
+  {
+    "q": "What is the Supreme Court’s relationship to the JBC?",
+    "a": "The reviewer distinguishes general supervision from control: supervision ensures compliance with prescribed rules; control ordinarily includes substituting the superior’s judgment.",
+    "ref": "Supervision versus control · p. 236",
+    "ids": [
+      "p236b12"
+    ]
+  },
+  {
+    "q": "What did Jardeleza say about the JBC unanimity rule and legal strategy?",
+    "a": "The source says the disagreement over Itu Aba legal strategy involved professional judgment rather than integrity, so the unanimity rule did not apply to it; the rule itself was not struck down.",
+    "ref": "Jardeleza; correction · p. 237",
+    "ids": [
+      "p237b2",
+      "p237b7",
+      "p237b8",
+      "p237b13"
+    ]
+  },
+  {
+    "q": "What due-process problem did Jardeleza identify?",
+    "a": "Jardeleza was not given adequate notice and a meaningful opportunity to answer allegations bearing on moral fitness; the Court included him in the shortlist. The source distinguishes Carpio’s role as resource person.",
+    "ref": "Jardeleza · pp. 237–238",
+    "ids": [
+      "p237b11",
+      "p238b4",
+      "p258b18"
+    ]
+  },
+  {
+    "q": "What constitutional judicial qualifications relate to the Jardeleza discussion?",
+    "a": "Article VIII Section 7(3) requires proven competence, integrity, probity and independence; the reviewer says morality is part of the broader concept of integrity.",
+    "ref": "Judicial integrity · p. 237",
+    "ids": []
+  },
+  {
+    "q": "What does Article VIII Section 13 require of collegiate courts?",
+    "a": "Conclusions must be reached in consultation before a case is assigned for opinion writing; certification is required, and members who take no part, dissent or abstain must state reasons. Lower collegiate courts observe the same requirements.",
+    "ref": "Consultation and certification · p. 238",
+    "ids": [
+      "p238b8",
+      "p238b9"
+    ]
+  },
+  {
+    "q": "Who signs the Supreme Court consultation certification?",
+    "a": "The reviewer notes the constitutional text calls for the Chief Justice’s certification in en banc and division cases; the division chair also signs an attestation in a division case.",
+    "ref": "Certification; correction · p. 238",
+    "ids": [
+      "p238b14"
+    ]
+  },
+  {
+    "q": "What is the rule on an unpromulgated court decision in Limkaichong?",
+    "a": "An unpromulgated draft is not a decision; a Justice may change a concurrence or register dissent before promulgation. The leaked draft did not replace the subsequently promulgated decision.",
+    "ref": "Limkaichong · pp. 238–239",
+    "ids": [
+      "p238b16",
+      "p238b17",
+      "p239b2"
+    ]
+  },
+  {
+    "q": "What must a court decision contain under Article VIII Section 14?",
+    "a": "It must clearly and distinctly express the facts and law on which it is based. A refusal or denial of a petition for review or motion for reconsideration must state its legal basis.",
+    "ref": "Article VIII Section 14 · p. 239",
+    "ids": [
+      "p239b5",
+      "p239b7",
+      "p239b8"
+    ]
+  },
+  {
+    "q": "How does the reviewer distinguish Section 14 from administrative due process?",
+    "a": "It says the constitutional provision expressly concerns courts, while Ang Tibay’s administrative due-process requirements make the reasons for a quasi-judicial decision known to parties.",
+    "ref": "Ang Tibay · p. 239",
+    "ids": []
+  },
+  {
+    "q": "What are the constitutional periods for deciding cases?",
+    "a": "From submission: 24 months for the Supreme Court, 12 months for lower collegiate courts, and three months for other lower courts, unless reduced by the Supreme Court as provided in Article VIII Section 15.",
+    "ref": "Decision periods · pp. 239–240",
+    "ids": [
+      "p239b15",
+      "p240b1",
+      "p240b2",
+      "p240b4",
+      "p240b5",
+      "p240b6",
+      "p240b7",
+      "p258b26"
+    ]
+  },
+  {
+    "q": "When is a case submitted for decision under Article VIII Section 15?",
+    "a": "Upon filing the last pleading, brief or memorandum required by the rules or by the court itself.",
+    "ref": "Submission for decision · p. 240",
+    "ids": []
+  },
+  {
+    "q": "What Sandiganbayan period distinction does the reviewer note?",
+    "a": "The 2001 resolution applied a three-month period to its trial function. The reviewer notes its 2018 internal rules distinguish 90 days for criminal judgments in original jurisdiction from 12 months in appellate jurisdiction.",
+    "ref": "Sandiganbayan; source note · p. 240",
+    "ids": [
+      "p240b8",
+      "p258b27"
+    ]
+  },
+  {
+    "q": "Does expiration of a constitutional decision period remove jurisdiction?",
+    "a": "No. The court must decide without further delay; a certification explains the delay, and responsibility for the delay may be incurred.",
+    "ref": "Missed deadlines · p. 240",
+    "ids": [
+      "p240b9",
+      "p240b10"
+    ]
+  },
+  {
+    "q": "What common safeguards do Article IX-A provisions give the constitutional commissions?",
+    "a": "They include independence, salary protection, fiscal autonomy, rulemaking within constitutional limits, majority decision and prescribed review, together with restrictions on commissioners’ other offices and interests.",
+    "ref": "Constitutional commissions · pp. 240–241",
+    "ids": [
+      "p241b1"
+    ]
+  },
+  {
+    "q": "Where are the commissions’ staggered terms stated?",
+    "a": "Section 1(2) of each commission’s own article—IX-B for CSC, IX-C for COMELEC and IX-D for COA—not in the general Article IX-A itself.",
+    "ref": "Staggered terms; correction · p. 241",
+    "ids": [
+      "p241b3",
+      "p241b4",
+      "p241b5",
+      "p241b6"
+    ]
+  },
+  {
+    "q": "How were the first CSC and COA terms staggered?",
+    "a": "For each three-member commission, the chairman’s first term was seven years and the two commissioners’ first terms were five and three years. Regular successors serve seven-year terms as provided.",
+    "ref": "CSC and COA staggering · pp. 241–243",
+    "ids": [
+      "p242b11",
+      "p242b14",
+      "p243b8",
+      "p258b33"
+    ]
+  },
+  {
+    "q": "How were the first COMELEC terms staggered?",
+    "a": "Of its seven members, three first terms were seven years, two were five years and two were three years.",
+    "ref": "COMELEC staggering · pp. 241–242",
+    "ids": [
+      "p242b16",
+      "p258b31"
+    ]
+  },
+  {
+    "q": "What did Imperial and Gaminde clarify about the start of the rotation?",
+    "a": "The source explains that the first terms share a common starting date, not necessarily the same actual appointment date. Gaminde fixed the common start under the 1987 Constitution at February 2, 1987. Imperial arose under the 1935 Constitution.",
+    "ref": "Imperial; Gaminde; correction · pp. 242–243",
+    "ids": [
+      "p242b6",
+      "p242b8",
+      "p242b10",
+      "p242b12",
+      "p243b2"
+    ]
+  },
+  {
+    "q": "Why does the Constitution stagger commission terms?",
+    "a": "The rotational scheme seeks to reinforce independence by spacing appointments. The lecturer observes that the six-year presidential and seven-year commission cycles may still permit one President to appoint all members in some circumstances.",
+    "ref": "Staggering; lecturer’s critique · p. 242",
+    "ids": [
+      "p242b5",
+      "p258b37"
+    ]
+  },
+  {
+    "q": "What term does a replacement serve when a commission seat becomes vacant mid-term?",
+    "a": "Only the unexpired portion of the predecessor’s term, preserving the rotation. If a seven-year chairman’s seat is vacated after five years, the illustrated remaining term is two years.",
+    "ref": "Replacement term · pp. 242–243",
+    "ids": [
+      "p242b15",
+      "p243b1",
+      "p258b34",
+      "p258b35"
+    ]
+  },
+  {
+    "q": "Are acting or temporary appointments allowed to constitutional commissions?",
+    "a": "No. The texts of the CSC, COMELEC and COA provisions prohibit appointing or designating a member in a temporary or acting capacity.",
+    "ref": "Acting appointments · pp. 241–245",
+    "ids": [
+      "p245b12"
+    ]
+  },
+  {
+    "q": "What distinction does the reviewer draw between absolute and accidental vacancies?",
+    "a": "An absolute vacancy arises from expiration of a term or retirement age; an accidental vacancy from death, incapacity, resignation or removal through impeachment, in the framework discussed.",
+    "ref": "Vacancy types · p. 244",
+    "ids": [
+      "p244b4",
+      "p244b5",
+      "p244b6",
+      "p259b2"
+    ]
+  },
+  {
+    "q": "What three conditions does the lecturer list for commissioner-to-chairman promotion?",
+    "a": "An accidental chairman vacancy; enough remaining time in the commissioner’s original term to accommodate the chair’s unexpired term; and prior resignation of the commissioner seat. Total service must remain within seven years.",
+    "ref": "Funa v. Villar · pp. 243–244",
+    "ids": [
+      "p243b5",
+      "p243b9",
+      "p243b10",
+      "p243b11",
+      "p243b13",
+      "p244b8",
+      "p244b9",
+      "p244b10",
+      "p244b11"
+    ]
+  },
+  {
+    "q": "What happens if the commissioner has more original time left than the chair’s remaining term?",
+    "a": "The lecturer says the excess is waived, because the replacement fills only the unexpired chairmanship.",
+    "ref": "Promotional appointment · pp. 244–245",
+    "ids": [
+      "p245b9",
+      "p245b10"
+    ]
+  },
+  {
+    "q": "In the lecturer’s Funa v. Villar illustrations, does six years left accommodate a four-year chair vacancy?",
+    "a": "Yes, if the vacancy is accidental and the other requirements are met. The excess is waived. Two years left does not accommodate four.",
+    "ref": "Villar illustrations · p. 245",
+    "ids": [
+      "p245b5",
+      "p245b6",
+      "p245b7",
+      "p245b8",
+      "p259b8",
+      "p259b9",
+      "p259b10"
+    ]
+  },
+  {
+    "q": "Why was Villar’s actual appointment as COA chair invalid in the reviewer?",
+    "a": "The former chairman’s full term expired, opening a full seven-year term. A shortened appointment disturbed the rotation; a full new term would make Villar’s combined service exceed seven years. The reviewer supplies the actual dates and notes the acting designation.",
+    "ref": "Villar; date correction · pp. 243–245",
+    "ids": [
+      "p243b12",
+      "p244b3",
+      "p245b16"
+    ]
+  },
+  {
+    "q": "What does COMELEC regulate under Article IX-C Section 4?",
+    "a": "During the election period it may supervise or regulate the enjoyment or utilization of specified franchises, permits and privileges to promote equal opportunity and free, orderly, honest, peaceful and credible elections.",
+    "ref": "COMELEC franchise regulation · pp. 245–246",
+    "ids": [
+      "p245b19",
+      "p246b2"
+    ]
+  },
+  {
+    "q": "What happened to the ban on campaign materials on PUVs and private terminals in 1-UTAK?",
+    "a": "The Court struck down the challenged provisions. The reviewer says the rule regulated placement, was content-neutral and failed intermediate scrutiny; the property remained privately owned and the ban also raised equal-protection concerns.",
+    "ref": "1-UTAK; scrutiny correction · pp. 246–247",
+    "ids": [
+      "p246b8",
+      "p246b15",
+      "p246b17",
+      "p259b18"
+    ]
+  },
+  {
+    "q": "How do PPI and TELEBAP contrast compulsory election space and time?",
+    "a": "PPI struck down required free newspaper space as a taking of private property without compensation. TELEBAP upheld the specified free broadcast airtime requirement as police-power regulation of scarce frequencies and a franchise privilege.",
+    "ref": "PPI versus TELEBAP · pp. 247–248",
+    "ids": [
+      "p247b7",
+      "p247b10",
+      "p247b11",
+      "p247b17",
+      "p248b1",
+      "p248b2"
+    ]
+  },
+  {
+    "q": "What does the reviewer say about COMELEC Time and Space under R.A. 9006?",
+    "a": "It says COMELEC Time is allocated free of charge, while COMELEC Space is acquired upon payment of just compensation.",
+    "ref": "Fair Election Act · p. 248",
+    "ids": []
+  },
+  {
+    "q": "What debt-related conduct does the reviewer identify as an administrative offense?",
+    "a": "Willful failure to pay a just debt. The reviewer defines a just debt as one judicially adjudicated or admitted by the debtor as to existence and justness; borrowing money alone is not the stated offense.",
+    "ref": "CSC discipline · p. 248",
+    "ids": [
+      "p248b14"
+    ]
+  },
+  {
+    "q": "What is the correction to the lecturer’s 30-day disciplinary threshold?",
+    "a": "The source says a suspension of not more than 30 days or fine not exceeding 30 days’ salary is ordinarily final under the cited rule—not merely penalties of less than 30 days. The 2025 RACCS also describes reconsideration and a due-process appeal.",
+    "ref": "Disciplinary remedies; correction · pp. 248–249",
+    "ids": [
+      "p248b19",
+      "p249b1",
+      "p249b4",
+      "p249b8",
+      "p259b24"
+    ]
+  },
+  {
+    "q": "When does a bureau-head removal become executory under the cited Administrative Code rule?",
+    "a": "The reviewer says removal is executory after confirmation by the Secretary concerned, even while further appeal proceeds. Confirmation is not the same as finality. Check the source’s quoted provision and context.",
+    "ref": "Removal and appeal · p. 249",
+    "ids": [
+      "p249b6"
+    ]
+  },
+  {
+    "q": "Why is preventive suspension pending investigation described as nonpunitive?",
+    "a": "Its purpose is preventive, including protecting evidence from alteration and preventing undue influence over witnesses.",
+    "ref": "Preventive suspension · p. 249",
+    "ids": [
+      "p249b10",
+      "p249b11",
+      "p249b12",
+      "p249b13",
+      "p249b14"
+    ]
+  },
+  {
+    "q": "What preventive-suspension periods does the reviewer list?",
+    "a": "CSC: 90 days; Local Government Code: 60 days; R.A. 3019 pendente lite: 90 days; Ombudsman: six months, under the respective frameworks. The limits and reinstatement rules depend on the proceeding.",
+    "ref": "Preventive suspension periods · p. 250",
+    "ids": [
+      "p250b1",
+      "p250b3",
+      "p250b4",
+      "p250b5",
+      "p250b6",
+      "p250b7",
+      "p259b28"
+    ]
+  },
+  {
+    "q": "What happens when the preventive-suspension period expires without decision?",
+    "a": "The source says reinstatement is automatic when the applicable period ends, excluding delay attributable to the respondent, and notes the 2025 RACCS distinction between national agencies and LGUs.",
+    "ref": "Reinstatement · p. 250",
+    "ids": [
+      "p250b9",
+      "p250b10"
+    ]
+  },
+  {
+    "q": "What qualifying charges does the reviewer report under the 2025 RACCS?",
+    "a": "Serious dishonesty, oppression, grave misconduct, gross neglect of duty, or an offense punishable by dismissal, including an applicable repeat offense. The reviewer separately states an evidentiary risk requirement.",
+    "ref": "Preventive-suspension charges; correction · pp. 250–251",
+    "ids": [
+      "p250b11",
+      "p250b16",
+      "p250b19"
+    ]
+  },
+  {
+    "q": "What additional condition does the reviewer say the 2025 RACCS requires before preventive suspension?",
+    "a": "A substantiated reason why the respondent’s continued presence risks the proceedings, such as access to evidence or influence over witnesses; a formal charge or notice of charge must precede or accompany the order.",
+    "ref": "Risk to investigation · pp. 250–251",
+    "ids": [
+      "p251b1"
+    ]
+  },
+  {
+    "q": "Who normally issues a preventive-suspension order, and what remedy does the lecturer give?",
+    "a": "Usually the agency head; the lecturer says no motion for reconsideration and an appeal to the CSC. The reviewer reports Section 38’s alternative 15-day triggers; check the source, not this card, for procedural use.",
+    "ref": "Preventive-suspension remedy · p. 251",
+    "ids": [
+      "p251b3",
+      "p251b4",
+      "p251b6",
+      "p251b12",
+      "p251b13",
+      "p259b33"
+    ]
+  },
+  {
+    "q": "What grounds for appealing preventive suspension does the lecturer list?",
+    "a": "Improper issuing authority; lack of a recognized ground; no formal charge or notice of charge; and other defects such as an excessive period, for which the excess is nullified.",
+    "ref": "Preventive-suspension appeal · p. 251",
+    "ids": [
+      "p251b8",
+      "p251b9",
+      "p251b10",
+      "p251b11"
+    ]
+  },
+  {
+    "q": "What two-step disciplinary process does the lecturer emphasize?",
+    "a": "A preliminary or fact-finding investigation, followed if prima facie evidence exists by a formal charge or notice of charge and a formal investigation. He treats the prior preliminary step as jurisdictional in the cases discussed.",
+    "ref": "Administrative disciplinary process · p. 251",
+    "ids": [
+      "p251b15",
+      "p251b16",
+      "p251b17",
+      "p251b18"
+    ]
+  },
+  {
+    "q": "How does the reviewer correct the distinction between formal charge and notice of charge?",
+    "a": "The lecturer used inside versus outside the organization. The reviewer says the 2025 RACCS distinguishes the disciplining authority’s own charge from a complaint by someone else after ex parte prima facie evaluation, even when the complainant is a co-worker.",
+    "ref": "Charge types; source correction · pp. 251–252",
+    "ids": [
+      "p251b19",
+      "p252b2",
+      "p252b3"
+    ]
+  },
+  {
+    "q": "Does a valid preventive suspension pending investigation automatically earn back salaries upon exoneration?",
+    "a": "The reviewer’s general rule says no: a valid preventive suspension pending investigation is not punitive, even if the respondent is later exonerated. It separately discusses invalid orders and suspension pending appeal.",
+    "ref": "Back salaries · p. 252",
+    "ids": [
+      "p252b8",
+      "p252b11",
+      "p252b17"
+    ]
+  },
+  {
+    "q": "How are preventive suspension pending investigation and pending appeal distinguished?",
+    "a": "The first is precautionary during investigation; the second describes an enforced dismissal or suspension while the appeal proceeds. The source says an unjustified enforced penalty after a successful appeal can be compensable.",
+    "ref": "Gloria; Cruz · pp. 252–253",
+    "ids": [
+      "p252b12",
+      "p252b16",
+      "p252b18"
+    ]
+  },
+  {
+    "q": "Does the source require literal acquittal of every unrelated lapse for back salaries?",
+    "a": "No. Its note on Cruz says exoneration of the charges causing dismissal may suffice despite a reprimand for a separate lapse; 2025 RACCS Section 100(a) mentions reinstatement after exoneration or reduction to reprimand. A lesser suspension alone does not settle entitlement.",
+    "ref": "Exoneration; correction · p. 253",
+    "ids": [
+      "p253b1",
+      "p253b2",
+      "p253b5"
+    ]
+  },
+  {
+    "q": "What does the lecturer’s 90-day back-salary illustration say?",
+    "a": "He treats the period exceeding a combined 90 days as unjustified: after a 60-day investigation suspension, he describes the next 30 days as still justified. This is his illustration; the source’s detailed notes on applicable rules and individual cases must also be read.",
+    "ref": "Back salaries; lecturer’s illustration · p. 253",
+    "ids": [
+      "p253b3",
+      "p253b4",
+      "p253b11",
+      "p260b4"
+    ]
+  },
+  {
+    "q": "What does the reviewer say about the former five-year back-pay cap?",
+    "a": "The lecturer says back salaries are no longer capped at five years. The reviewer notes the cited Baculi did not decide that cap and identifies Campol as rejecting it for illegal dismissal, subject to applicable deductions.",
+    "ref": "Back pay; case correction · p. 253",
+    "ids": [
+      "p253b6",
+      "p253b7",
+      "p253b9",
+      "p260b6"
+    ]
+  },
+  {
+    "q": "What does the reviewer say if a preventive-suspension order is invalid or exceeds its permitted duration?",
+    "a": "Its summary of the 2025 RACCS distinguishes a separate successful appeal of an invalid order, an otherwise proper order exceeding its period, and challenge in the main case, with different conditions for back wages. Read Section 39 as quoted in the source.",
+    "ref": "Invalid suspension; source note · pp. 253–254",
+    "ids": [
+      "p252b9"
+    ]
+  },
+  {
+    "q": "How can time out pending appeal affect a later reduced suspension penalty?",
+    "a": "The lecturer’s example treats a two-year suspension penalty as already served where the officer spent seven years out pending appeal. The reviewer cautions that entitlement to back salaries for the excess after reduction to a lesser suspension is an open point, not automatic.",
+    "ref": "Suspension credit; caution · p. 254",
+    "ids": [
+      "p254b6",
+      "p254b7",
+      "p254b8",
+      "p254b11",
+      "p254b12",
+      "p254b13",
+      "p260b7"
+    ]
+  },
+  {
+    "q": "What five Funa cases does the lecturer group for review?",
+    "a": "Funa v. Ermita; Funa v. Agra; Funa v. Duque; Funa v. Villar; and Funa v. MECO and COA. Duque concerns Article IX-A’s constitutional-commission prohibition.",
+    "ref": "Five Funa cases · pp. 254–255",
+    "ids": [
+      "p254b16",
+      "p254b17",
+      "p254b18",
+      "p254b19",
+      "p254b20",
+      "p254b21",
+      "p255b1"
+    ]
+  },
+  {
+    "q": "What bodies and accounts are within COA’s audit authority under Article IX-D Section 2(1)?",
+    "a": "The provision covers government funds and property, including chartered GOCCs, and specifies post-audit of other GOCCs, fiscal-autonomy bodies, autonomous state colleges and universities, and qualifying subsidized or equity-supported nongovernmental entities.",
+    "ref": "COA jurisdiction · p. 255",
+    "ids": [
+      "p255b2",
+      "p255b3",
+      "p255b5",
+      "p255b8",
+      "p255b9",
+      "p260b12"
+    ]
+  },
+  {
+    "q": "Can government funds given to a private entity be subject to COA audit?",
+    "a": "The reviewer gives a subsidized Red Cross project as an example and notes Article IX-D Section 2(1)(d) requires the specified statutory or grant-condition basis for post-audit of a nongovernmental entity.",
+    "ref": "Private entity and public funds · pp. 255–256",
+    "ids": [
+      "p255b6",
+      "p256b9"
+    ]
+  },
+  {
+    "q": "What did Funa v. MECO hold about COA jurisdiction?",
+    "a": "The reviewer describes MECO as a private, sui generis entity rather than a GOCC or government instrumentality. COA may audit the specified government fees it collects on the government’s behalf, not its accounts generally.",
+    "ref": "Funa v. MECO; correction · pp. 255–256",
+    "ids": [
+      "p255b10",
+      "p255b13",
+      "p256b2",
+      "p256b4",
+      "p260b14"
+    ]
+  },
+  {
+    "q": "What does Article IX-D Section 3 prohibit?",
+    "a": "No law may exempt any government entity or subsidiary, in any guise, or any investment of public funds from COA jurisdiction. The reviewer points to prior exemptions as the context.",
+    "ref": "COA anti-exemption clause · p. 256",
+    "ids": [
+      "p256b11"
+    ]
+  },
+  {
+    "q": "What was the result in Genuino and Figueroa after reconsideration?",
+    "a": "The 2023 ruling reversed the 2021 limitation: all PAGCOR funds, including corporate revenues, are subject to COA audit; the reviewer says the ruling applied prospectively. The law’s former limitation concerned the franchise tax and government share, not a sales tax.",
+    "ref": "Genuino; Figueroa; correction · pp. 256–257",
+    "ids": [
+      "p256b14",
+      "p257b3",
+      "p257b6"
+    ]
+  }
+]

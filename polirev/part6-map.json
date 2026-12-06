@@ -1,0 +1,580 @@
+[
+  {
+    "q": "What does delegata potestas non potest delegari mean in the reviewer?",
+    "a": "Delegated power generally cannot be redelegated. Modern government recognizes permitted delegations subject to constitutional and statutory limits.",
+    "ref": "Nondelegation maxim · p. 110",
+    "ids": [
+      "p110b5"
+    ]
+  },
+  {
+    "q": "What two kinds of discretion does the lecturer distinguish in delegation?",
+    "a": "The legislature decides what the law shall be; the delegate may be given discretion about how to implement or enforce a complete law.",
+    "ref": "Lecturer’s distinction · p. 110",
+    "ids": [
+      "p110b8",
+      "p110b9",
+      "p110b10"
+    ]
+  },
+  {
+    "q": "What are the two tests for valid legislative delegation?",
+    "a": "Completeness: the law is complete in essential terms when delegated. Sufficient standard: it supplies guidance and limits for the delegate. Both tests are required.",
+    "ref": "Pelaez · p. 110",
+    "ids": [
+      "p110b11",
+      "p110b12",
+      "p110b13",
+      "p110b15"
+    ]
+  },
+  {
+    "q": "Why was the delegation to create municipalities invalid in Pelaez?",
+    "a": "The reviewer says the law allowed presidential creation of municipalities as “public welfare may require,” without a sufficient standard.",
+    "ref": "Pelaez v. Auditor General · p. 110",
+    "ids": [
+      "p110b14",
+      "p110b16"
+    ]
+  },
+  {
+    "q": "What did Belgica identify as an undue delegation in the presidential-funds provisions?",
+    "a": "The reviewer says the broad Malampaya “other purposes” direction and the Presidential Social Fund provision lacked a sufficient standard. Its note corrects which wording belonged to which fund.",
+    "ref": "Belgica; wording correction · pp. 110–111",
+    "ids": [
+      "p110b18",
+      "p111b1",
+      "p111b4"
+    ]
+  },
+  {
+    "q": "What was the discretionary phrase problem in Ynot v. IAC?",
+    "a": "The executive order left confiscated property’s disposition to officials “as he may see fit.” The reviewer corrects the lecture’s name and describes the specific carabao and carabeef provisions.",
+    "ref": "Ynot; factual correction · p. 111",
+    "ids": [
+      "p111b5",
+      "p111b8"
+    ]
+  },
+  {
+    "q": "What does ALING TEPLA help recall?",
+    "a": "Tariff powers, emergency powers, the people, local governments, and administrative bodies—the five delegation categories listed by the lecturer.",
+    "ref": "Delegation mnemonic · p. 111",
+    "ids": [
+      "p111b9"
+    ]
+  },
+  {
+    "q": "What may Congress authorize the President to fix under Article VI, Section 28(2)?",
+    "a": "Tariff rates, import and export quotas, tonnage and wharfage dues, and other duties or imposts, within specified limits and restrictions and the national-development framework.",
+    "ref": "Tariff delegation · pp. 111–112",
+    "ids": [
+      "p111b16",
+      "p112b1"
+    ]
+  },
+  {
+    "q": "Why does the lecturer call tariff delegation expedient?",
+    "a": "International prices can change frequently; delegated rate-setting can respond without requiring Congress to enact a new law for each adjustment, within statutory and constitutional limits.",
+    "ref": "Tariff delegation; lecturer’s rationale · p. 112",
+    "ids": []
+  },
+  {
+    "q": "What was moot and what remained privileged in Akbayan v. Aquino?",
+    "a": "The reviewer says the request for the signed JPEPA text became moot after publication, while the request for offers and negotiation documents was denied under diplomatic-negotiations privilege.",
+    "ref": "Akbayan; disposition correction · p. 112",
+    "ids": [
+      "p112b7",
+      "p112b11"
+    ]
+  },
+  {
+    "q": "What conditions does Article VI, Section 23(2) place on emergency delegation?",
+    "a": "War or other national emergency; authorization by law; limited duration; prescribed restrictions; powers necessary and proper for a declared national policy; and withdrawal or cessation as the Constitution provides.",
+    "ref": "Emergency delegation · pp. 112–114",
+    "ids": [
+      "p112b13",
+      "p113b1",
+      "p113b14",
+      "p113b15",
+      "p114b1",
+      "p114b2",
+      "p114b3",
+      "p114b4",
+      "p114b5"
+    ]
+  },
+  {
+    "q": "What two reminders does David v. Arroyo supply about Article XII, Section 17?",
+    "a": "The State is not identical to the President, and the takeover provision is not self-executing; a proclamation alone does not give the President new takeover powers.",
+    "ref": "David v. Arroyo · p. 113",
+    "ids": [
+      "p113b3",
+      "p113b4",
+      "p113b5",
+      "p113b6",
+      "p113b8"
+    ]
+  },
+  {
+    "q": "Who decides whether to delegate emergency powers?",
+    "a": "The reviewer says Congress independently assesses whether to grant them; a presidential emergency proclamation neither compels that grant nor is necessarily a prerequisite for it.",
+    "ref": "Emergency powers; lecturer’s framework · p. 114",
+    "ids": [
+      "p114b7"
+    ]
+  },
+  {
+    "q": "What qualities did the lecturer attribute to a national emergency?",
+    "a": "Urgency and temporary duration. He uses housing and traffic examples to illustrate disagreement over when a problem constitutes a national emergency.",
+    "ref": "Emergency; lecturer’s view · p. 114",
+    "ids": [
+      "p114b12",
+      "p114b14"
+    ]
+  },
+  {
+    "q": "How does the reviewer distinguish a bill from a congressional resolution?",
+    "a": "A bill follows the Constitution’s lawmaking requirements; the reviewer describes resolutions as the usual vehicle for non-legislative congressional acts. Some constitutional provisions expressly assign consequences to a resolution.",
+    "ref": "Bills and resolutions · p. 115",
+    "ids": [
+      "p115b2",
+      "p115b3"
+    ]
+  },
+  {
+    "q": "What did Ang Nars say about a joint resolution and repeal of a statute?",
+    "a": "The Court held the joint resolution could not amend or repeal the statute in that case; the reviewer presents only a bill as becoming law, while distinguishing constitutional use of resolutions for other purposes.",
+    "ref": "Ang Nars · p. 115",
+    "ids": [
+      "p115b16",
+      "p115b17",
+      "p115b20"
+    ]
+  },
+  {
+    "q": "Can Congress withdraw delegated emergency powers by resolution?",
+    "a": "Yes. Article VI, Section 23(2) expressly permits earlier withdrawal by congressional resolution. The lecturer calls this an exception in his discussion; withdrawal of delegated powers is not necessarily repeal of every provision of the enabling statute.",
+    "ref": "Emergency powers; lecturer’s framing · pp. 115–116, 132",
+    "ids": [
+      "p115b21",
+      "p116b1",
+      "p132b19"
+    ]
+  },
+  {
+    "q": "What did the reviewer correct about Araneta v. Dinglasan and Rodriguez v. Gella?",
+    "a": "Araneta held the 1941 emergency grant had lapsed when Congress met in regular session in 1946. The vetoed-bill-as-concurrent-resolution point came from Rodriguez, not Araneta.",
+    "ref": "Araneta; Rodriguez; factual correction · p. 116",
+    "ids": [
+      "p116b2",
+      "p116b3",
+      "p116b5"
+    ]
+  },
+  {
+    "q": "Where does “next adjournment” appear in the two provisions compared?",
+    "a": "Article VI, Section 23(2) on emergency powers and Article VII, Section 16(2) on ad interim appointments. The reviewer distinguishes their applications.",
+    "ref": "Next adjournment · pp. 116–117",
+    "ids": [
+      "p116b10",
+      "p116b11",
+      "p116b12",
+      "p116b13",
+      "p117b17",
+      "p132b21"
+    ]
+  },
+  {
+    "q": "How does the reviewer distinguish regular and special congressional sessions?",
+    "a": "A regular session generally starts on the fourth Monday of July unless law fixes another date. The President may call a special session; the reviewer describes it as focused on subjects in the call.",
+    "ref": "Sessions · pp. 116–117",
+    "ids": [
+      "p116b15",
+      "p117b1",
+      "p117b2",
+      "p117b3"
+    ]
+  },
+  {
+    "q": "What is the lecturer’s interpretation of “next adjournment” for emergency powers?",
+    "a": "He interprets it as the adjournment of the next regular session, not an intervening special session. The reviewer notes that this is his application of Araneta, not a holding on the 1987 clause.",
+    "ref": "Lecturer’s interpretation; document caution · pp. 117, 132",
+    "ids": [
+      "p117b5",
+      "p117b8",
+      "p117b10",
+      "p121b3",
+      "p121b4",
+      "p121b6",
+      "p132b22"
+    ]
+  },
+  {
+    "q": "What three safeguards on delegated emergency powers does the reviewer list?",
+    "a": "Limited period; earlier withdrawal by resolution; and automatic cessation upon the next adjournment, subject to the Constitution and the delegating law.",
+    "ref": "Emergency safeguards · pp. 117, 132",
+    "ids": [
+      "p117b11",
+      "p117b13",
+      "p117b14",
+      "p117b15",
+      "p117b16",
+      "p132b14",
+      "p132b26"
+    ]
+  },
+  {
+    "q": "How do regular and ad interim appointments differ for positions needing confirmation?",
+    "a": "The reviewer says regular appointments are made while Congress is in session and take effect on confirmation; ad interim appointments are made in recess and take effect immediately, subject to confirmation. Both are permanent in character.",
+    "ref": "Appointments · p. 118",
+    "ids": [
+      "p118b1",
+      "p118b2",
+      "p118b6",
+      "p118b7"
+    ]
+  },
+  {
+    "q": "Why is an ad interim appointment not an acting appointment in Matibag?",
+    "a": "Matibag describes an ad interim appointment as permanent in character and effective immediately, although subject to the constitutional resolutory conditions.",
+    "ref": "Matibag; Bar flag · p. 118",
+    "ids": [
+      "p118b13",
+      "p118b14"
+    ]
+  },
+  {
+    "q": "How is the Commission on Appointments composed and how long must it act?",
+    "a": "It has the Senate President as ex officio chair, twelve senators and twelve House members chosen proportionally. It must act on appointments within thirty session days from submission.",
+    "ref": "Constitution Art. VI, Sec. 18 · p. 118",
+    "ids": [
+      "p118b12"
+    ]
+  },
+  {
+    "q": "May the President make an acting Cabinet appointment while Congress is in session?",
+    "a": "The reviewer says yes, citing Pimentel v. Ermita. It corrects the lecturer’s description of the action as mandamus: the case was a petition for certiorari and prohibition.",
+    "ref": "Pimentel; factual correction · p. 119",
+    "ids": [
+      "p119b5",
+      "p119b6",
+      "p119b9"
+    ]
+  },
+  {
+    "q": "Why does the reviewer say the Commission on Appointments cannot act during a congressional recess?",
+    "a": "It treats the Commission as an adjunct of Congress that functions when Congress is in session, including a special session.",
+    "ref": "Commission on Appointments · p. 119",
+    "ids": [
+      "p119b11"
+    ]
+  },
+  {
+    "q": "When does a regular appointment requiring CA confirmation take effect in the reviewer’s timeline?",
+    "a": "Upon confirmation, not retroactively to its making. The lecturer uses the Mar Roxas example and separately expresses doubt about de facto status before confirmation.",
+    "ref": "Regular appointment; lecturer’s example · pp. 119–120",
+    "ids": [
+      "p119b3",
+      "p120b1"
+    ]
+  },
+  {
+    "q": "What are the three outcomes for an ad interim appointment?",
+    "a": "Confirmation allows it to continue; disapproval ends it; and lack of action leads to lapse at the constitutionally relevant next adjournment.",
+    "ref": "Ad interim outcomes · pp. 120, 132",
+    "ids": [
+      "p120b10",
+      "p120b11",
+      "p120b12",
+      "p120b13",
+      "p132b32"
+    ]
+  },
+  {
+    "q": "Does an intervening special session count for the next-adjournment limit on an ad interim appointment?",
+    "a": "Yes, under Guevara v. Inocentes. The reviewer says the appointment lapsed upon adjournment of the special session even though the Commission had not organized.",
+    "ref": "Guevara · pp. 120–121",
+    "ids": [
+      "p120b14",
+      "p120b16",
+      "p121b2"
+    ]
+  },
+  {
+    "q": "Can a bypassed ad interim appointment be renewed? What about one disapproved by the CA?",
+    "a": "Matibag distinguishes them: a bypass involves no final action on the merits and may be renewed; a disapproved ad interim appointee cannot simply be extended a new appointment. This conflicts with the reviewer’s blanket claim that both may be renewed.",
+    "ref": "Primary-source conflict: Matibag versus reviewer · pp. 121, 132",
+    "ids": [
+      "p121b10"
+    ],
+    "primary": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/1/50648"
+  },
+  {
+    "q": "Why does the reviewer warn against relying on old blanket plebiscite/referendum distinctions?",
+    "a": "It says the traditional distinctions in participants, subject and binding effect do not consistently fit the specific constitutional uses. Analyze each provision rather than assume every referendum is merely advisory.",
+    "ref": "Plebiscite versus referendum · pp. 121–122",
+    "ids": [
+      "p121b14",
+      "p122b2",
+      "p122b4",
+      "p122b6"
+    ]
+  },
+  {
+    "q": "What four plebiscites does the reviewer identify?",
+    "a": "Constitutional amendments or revisions; specified LGU changes; creation of special metropolitan political subdivisions; and creation of autonomous regions under their organic acts.",
+    "ref": "Four plebiscites · p. 122",
+    "ids": [
+      "p122b9",
+      "p122b10",
+      "p122b11",
+      "p122b12",
+      "p122b13"
+    ]
+  },
+  {
+    "q": "What limits apply to a special metropolitan political subdivision?",
+    "a": "Its component cities and municipalities retain basic autonomy and their local executives and legislatures; the metropolitan authority’s jurisdiction is limited to basic services requiring coordination.",
+    "ref": "Article X, Sec. 11 · pp. 122–123",
+    "ids": [
+      "p122b14",
+      "p122b15"
+    ]
+  },
+  {
+    "q": "What did the reviewer say FEJODAP v. MMDA held about unified traffic ticketing?",
+    "a": "It reports that the unified system was upheld without eliminating the components’ local traffic competence, in the context of coordinated metropolitan services.",
+    "ref": "FEJODAP · pp. 122–123",
+    "ids": [
+      "p122b16",
+      "p123b2"
+    ]
+  },
+  {
+    "q": "What four referendum settings does the reviewer list?",
+    "a": "The convention question; changing the national name, anthem or seal; optional popular ratification of a foreign-bases treaty when Congress requires it; and initiative and referendum on legislation.",
+    "ref": "Four referendums · p. 123",
+    "ids": [
+      "p123b4",
+      "p123b5",
+      "p123b6",
+      "p123b7",
+      "p123b8"
+    ]
+  },
+  {
+    "q": "How may Congress submit the question of calling a constitutional convention to voters?",
+    "a": "Article XVII, Section 3 permits submission by a majority vote of all its members. The reviewer corrects the lecturer’s citation to Section 1.",
+    "ref": "Convention question; citation correction · p. 123",
+    "ids": [
+      "p123b10",
+      "p123b12"
+    ]
+  },
+  {
+    "q": "How does the reviewer distinguish changing the flag from changing the anthem or seal?",
+    "a": "The flag’s design is stated in the Constitution, while a new national name, anthem or seal may be adopted by law subject to ratification in a national referendum.",
+    "ref": "National symbols · pp. 123–124",
+    "ids": [
+      "p123b14"
+    ]
+  },
+  {
+    "q": "When is a national referendum on a foreign military bases, troops or facilities treaty required?",
+    "a": "Article XVIII, Section 25 makes it a condition when Congress so requires; it is not automatically required for every such treaty. Other constitutional conditions also apply.",
+    "ref": "Bases treaty referendum · p. 124",
+    "ids": [
+      "p124b2",
+      "p124b3"
+    ]
+  },
+  {
+    "q": "What petition thresholds does Article VI, Section 32 state for the national initiative framework?",
+    "a": "At least 10% of all registered voters, with each legislative district represented by at least 3% of its registered voters, subject to implementing law and the type of initiative.",
+    "ref": "Initiative · p. 124",
+    "ids": [
+      "p124b5",
+      "p124b6",
+      "p124b7"
+    ]
+  },
+  {
+    "q": "What did Santiago v. COMELEC hold about R.A. 6735 and constitutional amendments?",
+    "a": "The reviewer says R.A. 6735 was inadequate to implement initiative on constitutional amendments, while distinguishing initiative on laws and ordinances. Check later decisions and current law.",
+    "ref": "Santiago v. COMELEC · p. 124",
+    "ids": [
+      "p124b7"
+    ]
+  },
+  {
+    "q": "What national-initiative restrictions does the reviewer list under R.A. 6735?",
+    "a": "One petition for one proposition; one subject expressed in the title; and no petition to repeal an emergency law until 90 days after effectivity. It also describes indirect initiative.",
+    "ref": "National initiative · pp. 125, 133",
+    "ids": [
+      "p125b2",
+      "p125b3",
+      "p125b4",
+      "p125b5",
+      "p125b6",
+      "p133b6"
+    ]
+  },
+  {
+    "q": "What are the reviewer’s corrected limits on changing an ordinance approved by local initiative?",
+    "a": "R.A. 6735 Section 16 states no change within the first six months and a three-fourths vote for changes within the specified ensuing period; its barangay proviso refers to one year after those six months. Read the statute and applicable LGC rule.",
+    "ref": "Local initiative; correction · p. 125",
+    "ids": [
+      "p125b7",
+      "p125b10"
+    ],
+    "primary": "https://lawphil.net/statutes/repacts/ra1989/ra_6735_1989.html"
+  },
+  {
+    "q": "Can a local initiative contain more than one proposition?",
+    "a": "The reviewer says yes, provided the matters are within the sanggunian’s legislative competence, unlike its one-proposition rule for national initiative.",
+    "ref": "Local initiative · p. 125",
+    "ids": [
+      "p125b7"
+    ]
+  },
+  {
+    "q": "Can Congress repeal a law approved directly by initiative?",
+    "a": "The reviewer presents competing arguments and expressly leaves the question open; it does not establish either answer as settled law.",
+    "ref": "Initiative; lecturer’s open question · pp. 125–126",
+    "ids": []
+  },
+  {
+    "q": "Which fundamental powers are delegated to local governments in the reviewer?",
+    "a": "Police power under the LGC general-welfare clause, eminent domain under Section 19, and taxation subject to the Constitution and statutory authorization.",
+    "ref": "Local-government powers · p. 126",
+    "ids": [
+      "p126b4"
+    ]
+  },
+  {
+    "q": "What do Article X, Sections 1–3 cover in the reviewer’s structural outline?",
+    "a": "Political subdivisions, local autonomy, and the Local Government Code and decentralization framework including recall, initiative and referendum.",
+    "ref": "Article X structure · p. 126",
+    "ids": [
+      "p126b12"
+    ]
+  },
+  {
+    "q": "What decentralization distinction does the reviewer attribute to Limbona?",
+    "a": "It contrasts decentralization of administration for ordinary LGUs with greater autonomy for autonomous regions. Its note corrects the lecturer’s case citation.",
+    "ref": "Limbona; case-name correction · p. 127",
+    "ids": [
+      "p127b1",
+      "p127b2",
+      "p127b5"
+    ]
+  },
+  {
+    "q": "What presidential power applies to local governments under Article X, Section 4?",
+    "a": "General supervision, not general control. Provinces supervise component cities and municipalities; cities and municipalities supervise their component barangays as specified.",
+    "ref": "Local supervision · p. 127",
+    "ids": [
+      "p127b9",
+      "p127b10"
+    ]
+  },
+  {
+    "q": "How do control and supervision differ?",
+    "a": "Control includes authority to alter, reverse or substitute judgment when legally authorized; supervision ensures compliance with prescribed duties or legal limits without general power to substitute judgment.",
+    "ref": "Control versus supervision · p. 127",
+    "ids": [
+      "p127b13"
+    ]
+  },
+  {
+    "q": "How does Social Justice Society v. Atienza illustrate local supervision?",
+    "a": "The reviewer says the Energy Secretary, as the President’s alter ego, could not assert general control to override Manila’s Pandacan oil-depot ordinance.",
+    "ref": "SJS v. Atienza · pp. 127–128",
+    "ids": [
+      "p127b16",
+      "p128b1"
+    ]
+  },
+  {
+    "q": "Why did the casino ordinances fail in Magtajas v. Pryce Properties?",
+    "a": "They contradicted PAGCOR’s statutory authority; the reviewer uses the case to illustrate that delegated local legislation cannot defeat a national law.",
+    "ref": "Magtajas · p. 128",
+    "ids": [
+      "p128b4",
+      "p128b5",
+      "p128b7"
+    ]
+  },
+  {
+    "q": "What does the reviewer say about the 150-meter tobacco-sales hypothetical?",
+    "a": "The lecturer treats the ordinance as invalid because it changes the national 100-meter rule. Apply the actual statutory text and current case law; stricter local regulation is a context-sensitive question.",
+    "ref": "Lecturer’s Bar hypothetical · p. 128",
+    "ids": [
+      "p128b10"
+    ]
+  },
+  {
+    "q": "Is taxation inherent in a local government unit?",
+    "a": "The reviewer says no: LGUs exercise taxing authority under the Constitution and laws that set guidelines and limits. Local taxes accrue exclusively to local governments under Article X, Section 5.",
+    "ref": "Local taxation · p. 129",
+    "ids": [
+      "p129b8",
+      "p129b9"
+    ]
+  },
+  {
+    "q": "What did the reviewer correct about the Film Development Council’s status?",
+    "a": "The Council is a government agency, not a private corporation. The reviewer identifies the issue as directing local tax proceeds away from LGUs despite Article X, Section 5.",
+    "ref": "FDCP v. Colon Heritage; correction · pp. 129–130",
+    "ids": [
+      "p129b10",
+      "p129b12",
+      "p129b14",
+      "p129b15"
+    ]
+  },
+  {
+    "q": "What tax base did Mandanas v. Ochoa use for LGUs’ just share?",
+    "a": "National taxes, rather than only national internal-revenue taxes; the reviewer gives customs duties as an example.",
+    "ref": "Mandanas · p. 130",
+    "ids": [
+      "p130b3"
+    ]
+  },
+  {
+    "q": "What local-allotment shares does the reviewer give for LGC Sections 284–285?",
+    "a": "It lists 40% to local governments, then 23% provinces, 23% cities, 34% municipalities and 20% barangays. These are the reviewer’s statutory figures; check amendments and the applicable fiscal year.",
+    "ref": "LGC allotment figures · p. 130",
+    "ids": [
+      "p130b6"
+    ]
+  },
+  {
+    "q": "Can a GAA change LGC-fixed local-allotment percentages, according to Province of Batangas v. Romulo?",
+    "a": "The reviewer says no: a separate GAA cannot alter the percentages fixed in the Local Government Code in the way considered.",
+    "ref": "Province of Batangas v. Romulo · p. 130",
+    "ids": [
+      "p130b7"
+    ]
+  },
+  {
+    "q": "What does ACORD v. Zamora emphasize about an LGU’s national-tax share?",
+    "a": "Its release must be automatic under the Constitution, as the reviewer summarizes.",
+    "ref": "ACORD v. Zamora · p. 130",
+    "ids": [
+      "p130b9",
+      "p130b10"
+    ]
+  },
+  {
+    "q": "What three revenue sources does Article X, Sections 5–7 combine in the reviewer’s fiscal-autonomy summary?",
+    "a": "Locally generated revenue; a just share in national taxes automatically released; and an equitable share in proceeds of national wealth within the LGU’s area, as provided by law.",
+    "ref": "Local fiscal autonomy · pp. 129–130",
+    "ids": [
+      "p129b7",
+      "p130b11",
+      "p130b12"
+    ]
+  }
+]
